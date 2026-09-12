@@ -1,0 +1,4 @@
+---
+import type { GetStaticPaths } from 'astro'; import RedirectLayout from '../../../../layouts/RedirectLayout.astro'; export const getStaticPaths=(()=>[{params:{year:'2023',page:'2'},props:{destination:'/archives/2023/'}}]) satisfies GetStaticPaths; const {destination}=Astro.props;
+---
+<RedirectLayout destination={destination} title="年度归档页已合并" />

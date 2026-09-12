@@ -1,0 +1,261 @@
+[
+  {
+    "sourceFile": "ASGE.md",
+    "title": "Adaptive Spatial Goodness Encoding in Machine Learning",
+    "legacyPath": "/2026/01/25/ASGE/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "BS-Model.md",
+    "title": "基于BS模型条件下的期权价格改变策略",
+    "legacyPath": "/2025/01/21/BS-Model/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "ConvexMirror.md",
+    "title": "针对凸透镜应用于绘画语言的探究",
+    "legacyPath": "/2023/08/16/ConvexMirror/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "CwCLearning.md",
+    "title": "Convolutional Channel-wise Competitive Learning",
+    "legacyPath": "/2026/01/25/CwCLearning/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "GP.md",
+    "title": "Introduction to GP Regression",
+    "legacyPath": "/2025/06/16/GP/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "KCF.md",
+    "title": "OpenCV实现物体追踪",
+    "legacyPath": "/2023/01/19/KCF/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "LearnAI.md",
+    "title": "LearnAI",
+    "legacyPath": "/2023/01/19/LearnAI/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "OpenClaw-Claude-Code-Plugin.md",
+    "title": "OpenClaw Claude Code 插件开发笔记",
+    "legacyPath": "/2026/02/25/OpenClaw-Claude-Code-Plugin/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "P1065.md",
+    "title": "算法题解[模拟]P1065作业调度方案题解[NOIP2006提高组]",
+    "legacyPath": "/2023/05/19/P1065/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "PJSK2023Live.md",
+    "title": "世界计划 COLORFUL LIVE 2nd - Will -",
+    "legacyPath": "/2023/01/10/PJSK2023Live/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "Phase Plane Methods.md",
+    "title": "Phase Plane Method",
+    "legacyPath": "/2024/05/08/Phase Plane Methods/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "RLHF.md",
+    "title": "RLHF 强化学习人类反馈",
+    "legacyPath": "/2024/07/24/RLHF/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "RembrandtFinalYears.md",
+    "title": "伦勃朗与维米尔系列：Rembrandt's Final Years",
+    "legacyPath": "/2023/08/09/RembrandtFinalYears/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "RembrandtInAmsterdam.md",
+    "title": "伦勃朗与维米尔系列：Rembrandt In Amsterdam",
+    "legacyPath": "/2023/07/18/RembrandtInAmsterdam/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "RembrandtInHisPrime.md",
+    "title": "伦勃朗与维米尔系列：Rembrandt In His Prime",
+    "legacyPath": "/2023/07/22/RembrandtInHisPrime/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "RembrandtInLeiden.md",
+    "title": "伦勃朗与维米尔系列：Rembrandt In Leiden",
+    "legacyPath": "/2023/07/08/RembrandtInLeiden/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "ResNet.md",
+    "title": "Introduction to ResNet",
+    "legacyPath": "/2026/01/25/ResNet/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "SAV.md",
+    "title": "能量稳定梯度流方法在深度学习中的实证评估：理论承诺与实践挑战",
+    "legacyPath": "/2025/12/07/SAV/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "SID.md",
+    "title": "Synergistic Information Distillation for Machine Learning",
+    "legacyPath": "/2026/01/25/SID/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "Test-Page.md",
+    "title": "TestProject",
+    "legacyPath": "/2026/01/25/Test-Page/",
+    "hidden": true,
+    "math": true
+  },
+  {
+    "sourceFile": "TheMysteriousVermeer.md",
+    "title": "伦勃朗与维米尔系列：The Mysterious Vermeer",
+    "legacyPath": "/2023/08/16/TheMysteriousVermeer/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "dijkstra.md",
+    "title": "数据结构与算法：最短路径问题（1）",
+    "legacyPath": "/2023/12/14/dijkstra/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "final2022.md",
+    "title": "对2022的年度总结（二次元篇）",
+    "legacyPath": "/2022/12/31/final2022/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "hello-world.md",
+    "title": "Hello World",
+    "legacyPath": "/2022/08/23/hello-world/",
+    "hidden": true,
+    "math": false
+  },
+  {
+    "sourceFile": "kmeans.md",
+    "title": "数学建模算法：K-Means聚类算法",
+    "legacyPath": "/2023/08/23/kmeans/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "mahjong.md",
+    "title": "日式麻将个人技巧[持续更新中...]",
+    "legacyPath": "/2022/08/28/mahjong/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "mm-ahp.md",
+    "title": "数学建模算法：层次分析法",
+    "legacyPath": "/2023/08/22/mm-ahp/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "mzkHappyBirthday.md",
+    "title": "晓山瑞希HappyBirthday",
+    "legacyPath": "/2022/08/27/mzkHappyBirthday/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "nbndh.md",
+    "title": "从零开始的大学生活：初来UNNC",
+    "legacyPath": "/2022/09/13/nbndh/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "opcomment.md",
+    "title": "主播降临原神必胜客餐厅",
+    "legacyPath": "/2022/09/01/opcomment/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "pictureTest.md",
+    "title": "pictureTest",
+    "legacyPath": "/2022/08/25/pictureTest/",
+    "hidden": true,
+    "math": false
+  },
+  {
+    "sourceFile": "ridge.md",
+    "title": "浅谈岭回归与Armijo策略在梯度法中的表现",
+    "legacyPath": "/2025/11/22/ridge/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "solvePnP.md",
+    "title": "浅谈PnP的算法原理与实践",
+    "legacyPath": "/2023/01/13/solvePnP/",
+    "hidden": false,
+    "math": true
+  },
+  {
+    "sourceFile": "tensorboard.md",
+    "title": "Tensorboard 部署测试",
+    "legacyPath": "/2024/07/24/tensorboard/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "更新日志.md",
+    "title": "更新日志",
+    "legacyPath": "/2022/08/23/更新日志/",
+    "hidden": true,
+    "math": false
+  },
+  {
+    "sourceFile": "浅谈术力口与流量主义.md",
+    "title": "浅谈术力口与流量主义",
+    "legacyPath": "/2022/08/26/浅谈术力口与流量主义/",
+    "hidden": false,
+    "math": false
+  },
+  {
+    "sourceFile": "装机心得.md",
+    "title": "浅谈在惠普暗影精灵8下装Win11与Linux双系统",
+    "legacyPath": "/2022/09/18/装机心得/",
+    "hidden": false,
+    "math": false
+  }
+]

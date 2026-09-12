@@ -1,0 +1,4 @@
+---
+import type { GetStaticPaths } from 'astro'; import RedirectLayout from '../../../../layouts/RedirectLayout.astro'; export const getStaticPaths=(()=>['2','3'].map((page)=>({params:{category:'学习笔记',page},props:{destination:'/categories/学习笔记/'}}))) satisfies GetStaticPaths; const {destination}=Astro.props;
+---
+<RedirectLayout destination={destination} title="分类分页已合并" />

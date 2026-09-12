@@ -1,0 +1,29 @@
+---
+import type { Post } from '../lib/site';
+import { formatDate, readingMinutes, termHref } from '../lib/site';
+
+interface Props { post: Post; featured?: boolean; }
+const { post, featured = false } = Astro.props;
+---
+
+<article class:list={['post-card', { featured }]}>
+  <p class="meta">{formatDate(post.data.publishedAt)} · {readingMinutes(post.body)} 分钟阅读</p>
+  <h2><a href={post.data.legacyPath}>{post.data.title}</a></h2>
+  {post.data.description && <p class="summary">{post.data.description}</p>}
+  <div class="chips">
+    {post.data.categories.map((category) => <a class="chip" href={termHref('categories', category)}>{category}</a>)}
+    {post.data.tags.slice(0, featured ? 4 : 3).map((tag) => <a class="chip tag" href={termHref('tags', tag)}>#{tag}</a>)}
+  </div>
+</article>
+
+<style>
+  .post-card { padding: 27px 0; border-top: 1px solid var(--line); }
+  .post-card:first-child { border-top: 0; }
+  h2 { margin: .35rem 0 .65rem; font-family: var(--serif); font-size: clamp(1.35rem, 2.5vw, 1.8rem); line-height: 1.35; }
+  h2 a { color: var(--ink); text-decoration: none; }
+  h2 a:hover { color: var(--accent); }
+  .summary { margin: 0 0 1rem; color: var(--muted); font-size: .94rem; }
+  .tag { background: #f1eee7; color: #6c5c48; }
+  .featured { padding-top: 8px; }
+  .featured h2 { font-size: clamp(1.65rem, 3.2vw, 2.4rem); }
+</style>

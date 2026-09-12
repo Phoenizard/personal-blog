@@ -1,0 +1,5 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'; import { getTerms } from '../../lib/content'; import { termHref } from '../../lib/site'; const terms=await getTerms('tags'); const max=Math.max(...terms.map((t)=>t.count));
+---
+<BaseLayout title="标签"><section class="panel page-panel"><p class="eyebrow">Tags</p><h1 class="page-title">标签</h1><div class="cloud">{terms.map((term)=><a href={termHref('tags',term.name)} style={`--weight:${.82+term.count/max*.55}rem`}>#{term.name}<small>{term.count}</small></a>)}</div></section></BaseLayout>
+<style>.cloud{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:2rem}.cloud a{font-size:var(--weight);padding:.45rem .75rem;border-radius:999px;background:#f1eee7;color:#5d615f;text-decoration:none}.cloud a:hover{background:var(--accent-soft);color:var(--accent)}.cloud small{margin-left:.35rem;opacity:.62}</style>

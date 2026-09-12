@@ -1,0 +1,4 @@
+---
+import type { GetStaticPaths } from 'astro'; import RedirectLayout from '../../../layouts/RedirectLayout.astro'; export const getStaticPaths=(()=>['2','3','4'].map((page)=>({params:{page}}))) satisfies GetStaticPaths;
+---
+<RedirectLayout destination="/archives/" title="归档页已合并" />

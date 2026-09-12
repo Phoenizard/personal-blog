@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getVisiblePosts } from '../lib/content';
+
+const posts = await getVisiblePosts();
+const pagePosts = posts.slice(0, 10);
+---
+
+<BaseLayout>
+  <section class="panel page-panel hero">
+    <p class="eyebrow">Notes from the in-between</p>
+    <h1 class="page-title">在数学、计算与<br /><em>想象力</em>之间。</h1>
+    <p class="lead">应用数学、Scientific Computing、Modeling，以及一些二次元和生活记录。</p>
+  </section>
+  <section class="panel page-panel feed" aria-labelledby="latest-title">
+    <div class="section-head"><div><p class="eyebrow">Latest writing</p><h2 id="latest-title">最近文章</h2></div><a href="/archives/">查看全部 →</a></div>
+    {pagePosts.map((post, index) => <PostCard post={post} featured={index === 0} />)}
+    {posts.length > 10 && <nav class="pager" aria-label="文章分页"><span aria-current="page">1</span><a href="/page/2/">下一页 →</a></nav>}
+  </section>
+</BaseLayout>
+
+<style>
+  .hero { min-height: 330px; display: flex; flex-direction: column; justify-content: end; position: relative; overflow: hidden; }
+  .hero::after { content: '∞'; position: absolute; right: clamp(22px, 7vw, 80px); top: 30px; color: rgba(46,112,107,.08); font-family: var(--serif); font-size: clamp(8rem, 18vw, 14rem); line-height: 1; }
+  .hero > * { position: relative; z-index: 1; }.page-title em { color: var(--accent); font-weight: inherit; }
+  .feed { margin-top: 18px; padding-top: 38px; }.section-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 8px; }
+  .section-head h2 { margin: 0; font-family: var(--serif); font-size: 1.75rem; }.section-head > a { font-size: .85rem; text-decoration: none; }
+  .pager { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 22px; }.pager a { text-decoration: none; }
+</style>
