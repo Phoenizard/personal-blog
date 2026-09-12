@@ -89,7 +89,7 @@ $$
 
 同时，我们也应用了配合Armijo规则的梯度下降法，得到如下结果。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/LossPlotQ2.png" alt="LossPlotQ2" style="zoom:72%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/LossPlotQ2.png" alt="LossPlotQ2" style="zoom:72%;" loading="lazy" decoding="async">
 
 左图展示了目标函数随梯度下降算法的变化趋势。可以看到，尽管后期下降幅度不显著，但目标值保持递减，体现了线搜索策略的有效性。同时，我们的预期也得到验证：由于该问题是凸优化问题，梯度下降算法的参数 w 收敛于闭式解 w_closed form。黄色曲线表示 w 与 w_closed form 的范数差异，可见其持续收敛。右图展示了参数结果，w_GD 的结果与其闭式解非常接近，肉眼几乎无法区分。而 w_closed form 也较好地拟合了原问题中的真实参数，对模型具有良好的解释力。
 
@@ -99,11 +99,11 @@ $$
 
 下图展示了估计权重与真实权重差异的范数与正则化参数 λ 的关系。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/lambdaVSwnorm.png" alt="W_Norm Under different Lambda" style="zoom: 50%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/lambdaVSwnorm.png" alt="W_Norm Under different Lambda" style="zoom: 50%;" loading="lazy" decoding="async">
 
 这里我们在对数尺度上对 λ 进行采样。整体而言，λ 较小时表现优于 λ 较大的情况。放大观察 0 到 10 的区域，最低点出现在 λ = 0.82 处，值为 3.44。但观察 w_true 的真实分布后，由于 w_true 只有前 8 维是有效的，因此从分布相似性角度，分别分析前 8 维和后续维度的范数差异是有必要的：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/WtrueDiffPart.png" alt="WtrueDiffPart" style="zoom:72%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/WtrueDiffPart.png" alt="WtrueDiffPart" style="zoom:72%;" loading="lazy" decoding="async">
 
 这里我们分别度量了前 8 维和后 42 维，统计各自表现最佳的正则化强度。结果显示：**λ = 3.84 时，优化结果在抑制噪声方面表现最佳**；**λ = 0.39 时，对主要参数（前 8 维）的恢复最准确**。这反映了正则化强度实质上是在降噪和估计真实参数之间寻求平衡。在这两个极端状态下，我们发现之前全参数范数的最优解 λ = 0.83 正好位于 0.39 和 3.84 之间，是一种平衡两者的选择。事实上，我们还可以找到一个特殊的交点，即黄色和蓝色曲线的交点 λ = 1.94。尽管度量范数不一定完全代表对真实参数的相似性测量，但这个点也可作为两者平衡的状态。实际上，在后续对 MSE 的观测中，这两个点确实提供了对模型的良好估计。
 
@@ -173,7 +173,7 @@ $$
 
 下图描述了模型在不同正则化强度下的训练和测试误差。我们捕捉到关键点：在 λ = 1.2027 时测试集误差达到最小。在之前对 w_true 的范数差异分析中，我们得到了两个平衡噪声和参数估计的点（0.8276 和 1.9410），而真正的测试最低 MSE 也在其附近，这说明上述结论的估计是合理的。同时也再次说明，范数上的最小化并不一定代表优化参数和真实参数最相似。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MSEAnalysis.png" alt="MSEAnalysis" style="zoom:72%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MSEAnalysis.png" alt="MSEAnalysis" style="zoom:72%;" loading="lazy" decoding="async">
 
 从整体上看，随着 λ 的减小，测试 MSE 曲线呈现上升趋势，说明确实出现了过拟合现象；而当 λ 较大时，模型拟合程度不够。这与之前的分析一致。
 
@@ -213,8 +213,8 @@ while not Armijo Ineqn Condition:
 第一个实验针对每个参数对 $(\alpha, \beta)$，我们运行梯度下降法至 epoch=10000，绘制 $(\alpha, \beta)$ 关于 $-\log{\|\nabla f(\mathbf{w_n})\|}$ 的热力图以及目标函数的变化图：
 
 <div style="display: flex; gap: 20px;">
-    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/ConveragerParam.png" style="width: 48%;">
-    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/JvsAB.png" style="width: 48%;">
+    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/ConveragerParam.png" style="width: 48%;" loading="lazy" decoding="async">
+    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/JvsAB.png" style="width: 48%;" loading="lazy" decoding="async">
 </div>
 
 对于目标函数图，我们采样了 5 个点。注意到所有点最终能使函数收敛到的结果基本一致，而 α = 0.7 时的收敛速度优于 α = 0.3；对于 α = 0.7，β = 0.7 的收敛速度最佳。因此我们推测相对而言较大的 α 收敛速度最快，同时配合较大的 β 可以让收敛速度最优。尽管从目标函数的数值上我们很难比较不同参数对的收敛效果差异，我们进一步通过分析此时目标函数的梯度值来讨论。
@@ -235,7 +235,7 @@ $$
 
 在当前案例中，表现最好的区域符合直觉：高 β 高 α 意味着严格的下降程度和细致的 β 搜索。小幅度的步长变化可以确保找到最优步长，严格的下降程度意味着每次都能有效迭代，进而体现出良好的收敛结果。接下来我们对 α 的选择进行分析：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/ConvergenceTrajFixAlpha.png" alt="ConvergenceTrajFixAlpha" style="zoom:72%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/ConvergenceTrajFixAlpha.png" alt="ConvergenceTrajFixAlpha" style="zoom:72%;" loading="lazy" decoding="async">
 
 上图展示了 6 个不同 α 下的收敛趋势图，每个图中我们采样了 4 个 β 值下的梯度变化序列作为数据。可以观察到 α = 0.5 的图是一个分水岭，每张图中四个对象的收敛效率从红绿黄蓝的顺序渐变至黄蓝绿红，不同 β 值的梯度震荡也发生变化。对此我们提出如下解释：
 
@@ -245,20 +245,20 @@ $$
 
 下图展示了若干 α 下收敛度关于 β 的曲线。这也可以证明上述结论：**对于 α 较小时（line α = 0.3 和 0.4），尽管折线有波动，但收敛力度始终没有超过 1e-2 这条线，只有在 α 较大时，才有机会通过微调 β 使其进行有效的梯度下降，冲击高收敛效果。**
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/SemLineCompareInEpnFixA.png" style="zoom:60%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/SemLineCompareInEpnFixA.png" style="zoom:60%;" loading="lazy" decoding="async">
 
 同时我们还需要用这个图来阐述 β 的选择如何影响算法。可以看到在高 α 值曲线（0.5-0.8，α = 0.9 时下降条件过于苛刻不做讨论）均在 β = 0.9 时达到最大值，这符合直觉，因为保证较大的步幅对收敛有利。但这背后有一个潜在问题：如果我们把参考迭代次数从每次计算 `w_{k+1} = w_k + t_k * d_k` 换成总计算循环次数（梯度下降更新 + 线搜索循环），大 β 值会让步幅变化过于保守，导致较高的线搜索开销，这时适当减小 β 值会是更有利的策略，这一点我们会在下一个实验中进一步分析。我们还注意到特殊点 (0.4, 0.6)：尽管对于 α = 0.4 时整体收敛较差，但配合 β = 0.6 就会让算法焕然一新，这似乎可以归结为适应该问题目标函数的奇迹般的耦合点。
 
 <div style="display: flex; gap: 20px;">
-    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/46Shape.png" style="width: 48%;">
-    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/59-Shape.png" style="width: 48%;">
+    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/46Shape.png" style="width: 48%;" loading="lazy" decoding="async">
+    <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/59-Shape.png" style="width: 48%;" loading="lazy" decoding="async">
 </div>
 
 进一步看，绘制出 α = 0.4, β = 0.6 这组参数的收敛曲线令人惊讶。不同于右侧 (0.5, 0.9) 典型的大振幅持续有规律的下降，这组参数的步长曲线几乎是完全平坦的水平线（除了初始阶段和个别跳跃点），好似正好找到了一条最均匀的下降路径，同时震荡情况在很多状态都未出现。我们可以得出结论：尽管从常识上，大 α 大 β 可以使梯度下降有效进行，但也存在某些特殊的参数对，恰好在下降条件的严格性和步幅变化幅度中找到平衡，是"恰到好处"的巧合组合。
 
 最后，我们绘制目标函数的变化，看看是否与上述结论一致：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/objvsAB.png" alt="objvsAB" style="zoom:72%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/objvsAB.png" alt="objvsAB" style="zoom:72%;" loading="lazy" decoding="async">
 
 可以发现这与之前分析参数对的结果完全一致：**α 较大时，β 值主导收敛，β 越大收敛越好；当 α 较小时，α 主导收敛，整体效果上限较弱，且 β 对收敛影响较小**。
 
@@ -266,7 +266,7 @@ $$
 
 接下来我们将控制变量从固定 10000 epoch 变为梯度收敛至固定容差 tol=1e-3，通过检查使用的 epoch 次数和总循环数来验证上述结论。注意到在 α = 0.9 时，出现了几处空白，这是因为在线搜索中出现了步幅过小的问题，归因于 α 使下降要求过高导致的数值不稳定。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/CovTol.png" style="zoom:72%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/CovTol.png" style="zoom:72%;" loading="lazy" decoding="async">
 
 首先我们关注梯度下降循环的 epoch 数，这个图与上面固定 epoch=10000 下各点收敛情况一致，依然呈现出小 β 和右下角收敛效果弱、中部递增、右上角最强的区域性分布。但当我们统计总循环开销时，情况发生变化：右上角尽管有优势，但与 β 较小时差异不大，说明从计算开销角度，小 β 能更快达到符合 Armijo 条件的步幅，这弥补了其每步 w 移动较小的劣势；而对于右下角则更加糟糕，缓慢的线搜索搭配不充分的下降使其在总开销上表现糟糕。对于近似的 epoch 收敛情况，我们上面说过适当减小 β 值会是更有力的策略。可以看到 (0.8, 0.6) 和 (0.8, 0.7) 两者收敛到 1e-2 的 epoch 数都约为 16000，但其总循环数差了 1e5 次，说明平均每次梯度下降，β = 0.6 都比 β = 0.7 少约 8 次线搜索迭代。令人震惊的依然是 (0.4, 0.6) 不仅在 epoch 数上表现优异，在总计算数上更是降到了 1e6 以下，大幅领先其他参数对。我们认为这个特殊点就是对该问题最合适也最巧合的参数选择。进而我们可以有一下归纳：
 

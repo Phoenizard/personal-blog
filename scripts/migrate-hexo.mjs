@@ -88,6 +88,12 @@ for (const filename of postFiles) {
   // Preserve every existing OSS URL verbatim. HTML image syntax is used only
   // so URLs containing spaces or parentheses remain unambiguous to Markdown.
   body = body.replace(/^\s*!\[([^\]]*)\]\((https?:\/\/.+)\)[ \t]*$/gm, (_, alt, url) => `<img src="${url}" alt="${alt.replace(/"/g, '&quot;')}" loading="lazy" decoding="async">\n`);
+  body = body.replace(/<img\b([^>]*)>/gi, (_, originalAttributes) => {
+    let attributes = originalAttributes.replace(/\s*\/\s*$/, '');
+    if (!/\bloading\s*=/i.test(attributes)) attributes += ' loading="lazy"';
+    if (!/\bdecoding\s*=/i.test(attributes)) attributes += ' decoding="async"';
+    return `<img${attributes}>`;
+  });
   for (const match of body.matchAll(/<img[^>]+src=["'](https?:\/\/[^"']+)["']/g)) remoteImages.add(match[1]);
   const publishedAt = data.date instanceof Date
     ? data.date.toISOString().replace('T', ' ').replace(/\.000Z$/, '')

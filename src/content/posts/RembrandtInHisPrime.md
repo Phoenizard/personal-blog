@@ -23,7 +23,7 @@
 
 ##### Woman Asleep(Saskia)
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Woman-Asleep.png" alt="Woman Asleep" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Woman-Asleep.png" alt="Woman Asleep" style="zoom:25%;" loading="lazy" decoding="async">
 
 ##### Saskia in her Room
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Saskia-in-her-Room.png" alt="Saskia in her Room" loading="lazy" decoding="async">
@@ -34,25 +34,25 @@
 
 儿子13岁时的肖像
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-at-his-Desk.png" alt="Titus at his Desk" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-at-his-Desk.png" alt="Titus at his Desk" style="zoom:25%;" loading="lazy" decoding="async">
 
 ##### Titus, the Artist’s Son, Reading
 
 儿子15岁的肖像
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-the-Artists-Son-Reading.png" alt="Titus, the Artist’s Son, Reading" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-the-Artists-Son-Reading.png" alt="Titus, the Artist’s Son, Reading" style="zoom:25%;" loading="lazy" decoding="async">
 
 ##### Titus, the Artist’s Son
 
 儿子16岁的肖像
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-the-Artists-Son.png" alt="Titus, the Artist’s Son" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-the-Artists-Son.png" alt="Titus, the Artist’s Son" style="zoom:25%;" loading="lazy" decoding="async">
 
 ##### Titus in a Monk’s Habit
 
 儿子19岁的肖像
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-in-a-Monks-Habit.png" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Titus-in-a-Monks-Habit.png" style="zoom:25%;" loading="lazy" decoding="async">
 
 
 
@@ -90,7 +90,7 @@
 
 在画面中，人的目光各不相同，先看看两位主角，罗姆波特中士(Sergeant Rombout Kemp)伸出右臂指向画面中央，将我们的视线引向最重要的人物。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Detail1-NW.png" style="zoom: 33%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Detail1-NW.png" style="zoom: 33%;" loading="lazy" decoding="async">
 
 科克上尉的衣着精致，披一条红色的丝绸缎带，缎带的尾端在膝盖处飘摇。他的右手戴着手套，捏着一根手杖——象征着他的权威，左手向前伸出，好像已经要戳破画布，碰到你的脸，他摆出这个手势的意思好像是向身旁的中尉下达命令：整肃队伍，马上出发。
 
@@ -103,9 +103,9 @@
 
 伦勃朗对持枪、装弹的刻画上也是有讲究的，他充分的了解两个东西的模样并精准的画了出来：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Detail4-NW.png" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Detail4-NW.png" style="zoom:25%;" loading="lazy" decoding="async">
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Detail5-NW.png" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Detail5-NW.png" style="zoom:25%;" loading="lazy" decoding="async">
 
 画面里，每个人都不是静止的，伦勃朗为每个人都精心安排了一出戏剧，让他们展现自己的模样。你仿佛置身于此，感受一场民兵队传奇的出行。
 

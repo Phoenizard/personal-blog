@@ -121,6 +121,24 @@ button, input { font: inherit; }
 .prose pre { border-radius: 14px; padding: 1rem; overflow-x: auto; border: 1px solid var(--line); }
 .prose figure, .prose picture { display: block; margin: 1.7rem auto; text-align: center; }
 .prose img { border-radius: 12px; box-shadow: 0 10px 32px rgba(30, 40, 40, .11); }
+.prose img.zoomable { cursor: zoom-in; }
+.image-viewer {
+  width: min(94vw, 1400px);
+  max-width: none;
+  height: min(92vh, 1000px);
+  max-height: none;
+  padding: 3rem 1rem 1rem;
+  border: 0;
+  border-radius: 18px;
+  background: rgba(20, 25, 27, .96);
+  color: white;
+}
+.image-viewer::backdrop { background: rgba(12, 17, 18, .78); backdrop-filter: blur(5px); }
+.image-viewer figure { display: grid; place-items: center; height: 100%; margin: 0; }
+.image-viewer img { max-width: 100%; max-height: calc(100% - 2rem); object-fit: contain; }
+.image-viewer figcaption { margin-top: .6rem; color: #e6eceb; text-align: center; }
+.image-viewer-close { position: absolute; top: .55rem; right: .8rem; border: 0; background: transparent; color: white; font-size: 2rem; line-height: 1; cursor: pointer; }
+.prose iframe { display: block; width: 100%; max-width: 760px; aspect-ratio: 16 / 9; height: auto; margin: 1.7rem auto; border: 0; border-radius: 12px; }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 2.6rem 0; }
 .prose mjx-container[display='true'] { overflow-x: auto; overflow-y: hidden; padding: .4rem 0; }
 

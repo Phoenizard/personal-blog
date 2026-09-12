@@ -15,8 +15,6 @@
 "sourceFile": "SID.md"
 ---
 
-# Synergistic Information Distillation (SID)
-
 该算法通过**协同信息蒸馏**实现完全无反向传播的模块化训练，核心思想是将深度网络分解为多个独立优化的模块，每个模块通过局部目标函数逐步精炼”信念分布”。
 
 ## 网络架构
@@ -161,6 +159,7 @@ $$
 
 - 拉近模块输出与真实标签
 - 提供主要的监督信号
+
 **Consistency Term（一致性项）**： $ D_{KL}(p_i | \text{sg}(p_{i-1})) = \sum_{k=1}^{N} p_i^{(k)} \log \frac{p_i^{(k)}}{p_{i-1}^{(k)}} $
 
 - 防止当前模块过度偏离前序模块
@@ -202,7 +201,7 @@ $$
 \frac{\partial \mathcal{L}_{\text{total}}}{\partial w_1} = \sum_{i=1}^{L} \frac{\partial \mathcal{L}_i}{\partial w_1} 
 $$
 
-**关键点:** $\sum_i \frac{\partial \mathcal{L}_i}{\partial z}$ **可并行计算，**但 $\frac{\partial f_3}{\partial h_2} \cdot \frac{\partial f_2}{\partial h_1} \cdot \frac{\partial f_1}{\partial w_1}$ **必须串行，**这部分复杂度与 BP 相同
+**关键点：**$\sum_i \frac{\partial \mathcal{L}_i}{\partial z}$ **可并行计算**，但 $\frac{\partial f_3}{\partial h_2} \cdot \frac{\partial f_2}{\partial h_1} \cdot \frac{\partial f_1}{\partial w_1}$ **必须串行**，这部分复杂度与 BP 相同
 
 ---
 
@@ -231,6 +230,7 @@ $$
 - **传统 BP**（单分类头）： $ T_{BP} = T_{\text{feat fwd}} + T_{\text{cls fwd}} + T_{\text{cls bwd}} + T_{\text{feat bwd}} $
 - **SID**（多模块）： $ T_{SID} = T_{\text{feat fwd}} + \max_i T_{g_i \text{ fwd}} + \max_i T_{g_i \text{ bwd}} + T_{\text{feat bwd}} $
 - **理论加速**：如果 $\max_i T_{g_i} < T_{\text{单分类头}}$，可能更快，但增加了额外模块计算，未必总是更快
+
 **论文实测**：在理想并行条件下，加速 **2-3倍**
 
 ---
@@ -245,6 +245,7 @@ $$
 
 - CIFAR-100 实验：150 MB → 1.25 MB
 - **节省 120 倍**
+
 **原因**：
 
 - Teacher beliefs 只是概率向量（小）

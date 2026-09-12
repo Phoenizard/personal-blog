@@ -27,7 +27,7 @@
 - 凸透镜技巧在绘画中的含义，即艺术家使用凸透镜，相比于直接对平面作画，有何差异及用意
 - 凸透镜对艺术家观察真实事物的改变
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Parmigianino_Selfportrait.jpg" style="zoom:10%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Parmigianino_Selfportrait.jpg" style="zoom:10%;" loading="lazy" decoding="async">
 
 ### 凸透镜对绘画方式的影响
 
@@ -43,7 +43,7 @@
 
 除了帕尔米贾尼诺直接把凸透镜成的像作为绘画作品外，艺术家们还常常把成像作为另一个绘画空间，添加在画面中（如凡·艾克的《阿尔诺芬尼夫妇》）。事实上对于任何艺术家来说，在不用凸透镜的情况下把现实中的事物通过恰当的扭曲并且与透镜中呈现的光学现象完全一致几乎是不可能的。正因如此，凸透镜给予了画家机会去在原本的绘画平面中构造一层新的绘画空间，在过去艺术家也尝试过创造过多重视觉空间。荷兰画家格利特·窦（Gerard Dou）就常用障眼法来创造出特别的视觉效果，在他的一张自画像中，一个男人靠在窗台上，抽着烟斗看着我们。窦使用障眼法，创造了窗内和窗外两个空间，窗台上那本打开的书似乎从窗户伸到我们的空间里，挂在铜杆上的窗帘仿佛就在画外，一拉上就能把画面遮住。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Gerard_Dou_-_Self-Portrait_-_WGA06660.jpg" style="zoom:5%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Gerard_Dou_-_Self-Portrait_-_WGA06660.jpg" style="zoom:5%;" loading="lazy" decoding="async">
 
 因而，利用凸透镜作画给予了画家一个全新的方式去创造一个新的空间，来进一步帮助他们展示其想表达的事物与意义。同时，凸透镜带来的真实的光学扭曲使得整个艺术作品跟有表现力。
 
@@ -53,7 +53,7 @@
 
 如果说平面镜是对现实真实的还原，那么凸透镜就是对现实真实的“扭曲”与“放大”。关于扭曲，通过对画面的夸张或者扭曲来突出主题在艺术史上还是较为常见的，比如说爱德华·蒙克的《呐喊》或者卡拉瓦乔的《美杜莎》。在蒙克的《呐喊》中，大胆的扭曲将手法将所有线条似乎都趋向版画上惟一的中心——那个高声呼喊的如同骷髅般的头部，把人物的恐惧、焦虑与绝望通过这种类漫画式的模样表达出来，直击人心。而卡拉瓦乔的美杜莎虽然没有蒙克那样夸张，但也将美杜莎将死时的愤恨通过脸部表情的扭曲凸显出来，塑造了一幅骇人的面庞。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Caravaggio_-_Medusa_-_Google_Art_Project.jpg" style="zoom:8%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Caravaggio_-_Medusa_-_Google_Art_Project.jpg" style="zoom:8%;" loading="lazy" decoding="async">
 
 凸透镜同样给予画家另一种观察扭曲、表达扭曲的方法。不同于《呐喊》或者《美杜莎》对一个细节的夸张（甚至是虚假、表现主义的夸张）与扭曲。凸透镜的成像是和谐的，现实主义的，却在这种写实中添加了魔幻色彩，夸张了原有的真实。宛如一个连接着真实与理想的桥梁，在和谐中给予了作者表达自我，超越真实的机会。让我们再说回帕米贾尼诺的《凸面镜的自画像》，艺术家刻意将自己的手放在镜前，并发生扭曲，是整个画面最引人注意的。有人推测，20岁的艺术家渴望得到人们的注意，表达自己的才华，便把自己的手作为重点，暗示自己的才华。在整个过程中，艺术家事实上是对镜中的像进行了复刻，在写实的同时利用透镜突出了“自我”这一主题。
 
@@ -63,9 +63,9 @@
 
 值得注意的是另一幅艺术作品，荷兰画家卡雷尔（Carel Fabritius）对代尔夫特一个街景的描绘《A View of Delft》，这幅画面尽管有人猜测这是艺术家面对这凸透镜对街道广角的绘制，但本文并不认可这样的观点，尽管画面呈现出类似于广角镜一样的视觉效果，但是我们可以看到从教堂往右方向，并没有像凸透镜般发生光学上的弯曲，如果把作品认定为透镜下的观察，笔直的树木以及房屋反而带来了一种突兀以及不和谐感。同时，不像上文所说，远处的房屋在放大后也清晰可辨，连窗户分造型都是精准清晰的，不符合对透镜失焦的表述。这幅画更有可能是利用了一种独特的透视手法，如同另一位荷兰艺术家Pieter Janssens Elinga在其作品《透视盒》（Perspective box）一样，是一种透视的表达。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The_Convex_Mirror_(c_1916)_George_Washington_Lambert_002.jpg" style="zoom:25%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The_Convex_Mirror_(c_1916)_George_Washington_Lambert_002.jpg" style="zoom:25%;" loading="lazy" decoding="async">
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/FabritiusViewOfDelft.jpg" style="zoom:8%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/FabritiusViewOfDelft.jpg" style="zoom:8%;" loading="lazy" decoding="async">
 
 ### 结语
 

@@ -174,7 +174,7 @@ vector<Point2f> get2DPoint(Mat rawImage)
 
 **注意是从左上顺指针输出角点坐标**
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/getPoint.jpeg" alt="getPoint" style="zoom:30%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/getPoint.jpeg" alt="getPoint" style="zoom:30%;" loading="lazy" decoding="async">
 
 
 

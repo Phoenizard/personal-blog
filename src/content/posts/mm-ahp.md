@@ -29,7 +29,7 @@
 
 #### 模型流程
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/AHP_1.png" style="zoom:50%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/AHP_1.png" style="zoom:50%;" loading="lazy" decoding="async">
 
 ##### 数据预处理
 

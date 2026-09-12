@@ -15,8 +15,6 @@
 "sourceFile": "ASGE.md"
 ---
 
-# Adaptive Spatial Goodness Encoding
-
 该算法结构模仿VGG的Block思想，提出了带有Adaptive Spatial Goodness Encoding的Block模块：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_c2dd9413.png" alt="" loading="lazy" decoding="async">
 
@@ -24,6 +22,7 @@
 
 - 输入X_i为多通道矩阵数据(H, W, c)
 - Convolution → ReLU → RMS Pool →  Layer Norm
+
 ### RMS Pool
 
 $X: (H, W, C) → Y1: (H/s, W/s, C)$ 其中，对于每个池化窗口$s\times s$,计算
@@ -59,6 +58,7 @@ $$
 - $C_L$：最后一个卷积层的通道数
 - $\alpha \geq 0$：超参数，控制分割粒度（论文中 $\alpha=1$ 效果最佳）
 - $H_l, W_l$：第 $l$ 层的空间维度
+
 **设计原理**：浅层（$C_l$ 小）→ $P_l$ 大 → 更细粒度的空间分割；深层（$C_l$ 大）→ $P_l$ 小 → 更粗粒度的空间分割，进而得到 $P_l \times P_l \times C_l$ 个区块，对于每一个区块都有一个goodness评估值中$c \in \{1, 2, \ldots, C_l\}$为通道索引，$i, j \in \{1, 2, \ldots, P_l\}$为patch的空间位置索引
 
 ### **Goodness 计算公式**：
@@ -97,6 +97,7 @@ $$
 - **GAP**：Global Average Pooling，对 $\mathbf{Y}_L$ 的空间维度做全局平均
 - **特点**：仅使用最后一层，分类器参数最少
 - **适用场景**：推理速度优先
+
 ### **Fusion Pred - 累积层融合预测**
 
 $$
@@ -109,6 +110,7 @@ $$
   - 分类器参数量最大：$\sum_{l=2}^{L} C_l$ 个输入特征
   - 需要存储中间激活，内存开销较高
 - **灵感来源**：原始FF算法（Hinton 2022）的多层融合策略
+
 ### **Best Pred - 最佳层选择预测**
 
 $$
@@ -125,12 +127,14 @@ $$
   - **支持Early Exit**：推理时可在 $l^*$ 层提前终止，节省计算
   - **内存零开销**：无需存储其他层的激活
 - **Trade-off**：牺牲少量准确率（~1.74%）换取零参数和零内存
+
 ## 算法分析
 
 **1. 解决 FF 的深度退化问题**
 
 - **原始 FF 问题**：深层准确率递减
 - **ASGE 解决方案**：通过空间 goodness 编码，深层准确率单调递增
+
 **2. 自适应的特征粒度匹配**
 
 $$
@@ -140,11 +144,13 @@ $$
 - **浅层**（通道少）→ 细粒度分割 → 捕获局部细节
 - **深层**（通道多）→ 粗粒度分割 → 捕获全局语义
 - 符合 CNN 的层次化特征抽象规律
+
 **3. 能量守恒的信息传递**
 
 - **RMS Pooling** 保持激活能量不失真
 - Goodness（均方激活）与 RMS Pool 数学一致
 - 相比 Max/Avg Pool，信息损失更小
+
 **4. 解耦通道数与类别数**
 
 $$
@@ -153,9 +159,11 @@ $$
 
 - **CwC 问题**：$C_l \propto N$，ImageNet (N=1000) 导致通道爆炸
 - **ASGE 优势**：$C_l$ 独立于 $N$，可扩展到大规模数据集
+
 **5. 局部监督 + 全局一致性**
 
 - 每层独立优化 → 并行训练，无梯度锁定
 - 空间 goodness 提供丰富的局部信号
 - 随机投影连接局部特征与全局标签
+
 **实验验证**：CIFAR-100 上超越所有 FF 变体 12.33%，首次成功应用于 ImageNet

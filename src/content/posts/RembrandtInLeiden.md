@@ -45,12 +45,12 @@
 
   公元1517年，文艺复兴时期，16世纪至17世纪，以马丁·路德为首的教徒发动了一场针对天主教堂的政治革命，其反对天主教需要从外在条件得到救赎的理论，大肆宣传赎罪券等行为，提倡人的救赎应该来源于内心的信念，与上帝直接对话。同时，以加尔文为首的加尔文教派也在进行改革，他们遵循救赎预定论「Predestination」，认为上帝已经将每个人的命运制定完毕，每个人只需要完成上帝的旨意就能得到救赎，值得注意的是，在后期"上帝的旨意"演变为了为上帝制造财富，这便是资本主义一部分的信仰基础。
 
-  <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Luther_Calvin.png" alt="Luther and Calvin" style="zoom:30%;"/>
+  <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Luther_Calvin.png" alt="Luther and Calvin" style="zoom:30%;" loading="lazy" decoding="async">
   
   
   这场运动贯穿整个神圣罗马帝国，在阿尔卑斯山以北的尼德兰新教徒也在发动革命，他们形成了乌得勒支同盟「Unie van Utrecht」。16世纪中期，加尔文教在尼德兰的教徒迅速增多，因十诫中反对制造偶像，用偶像代替神，加尔文教徒大肆破环圣像，不时发生武装的加尔文教徒同当局和教会的冲突，也正为了80年战争的导火索。
   
-  <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Iconoclasts_in_a_Church.png" alt="Iconoclasts in a Church" style="zoom:30%;" />
+  <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Iconoclasts_in_a_Church.png" alt="Iconoclasts in a Church" style="zoom:30%;" loading="lazy" decoding="async">
   
   在80年独立战争结束后，尼德兰七省联合共和国被西班牙承认独立，世界上第一个去中心化经济结构体系的议会制国家成立，是世界上最早成立的资本主义社会。  
   
@@ -69,7 +69,7 @@
 
 除了伦勃朗，同时期北方还有三大画家也曾绘制过自画像，分别是凡艾克、鲁本斯和丢勒：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/North_Portrait2.png" style="zoom:45%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/North_Portrait2.png" style="zoom:45%;" loading="lazy" decoding="async">
 
 
 
@@ -81,7 +81,7 @@
 
 1606年7月15日伦勃朗出生于荷兰共和国莱顿的一个小磨坊。少年时他被送往拉丁学院学习文科三艺：语法、词汇、逻辑，并在三年后的14岁进入莱顿大学，但显然伦勃朗不太愿意在大学学习，他辍学求师，先后拜访了两位莱顿的画师。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/TheMill.png" alt="The Mill" style="zoom:33%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/TheMill.png" alt="The Mill" style="zoom:33%;" loading="lazy" decoding="async">
 
 
 
@@ -129,7 +129,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 伦勃朗与这位师兄关系甚好，两人相互学习合作作画，甚至共处一个画室，两人还给对方分别作了肖像。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RembrandtAndLievens.png" style="zoom:30%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RembrandtAndLievens.png" style="zoom:30%;" loading="lazy" decoding="async">
 
 而相比之下，伦勃朗虽然也学习了卡拉瓦乔的艺术风格，但是此时的伦勃朗用光更加柔和，细腻。
 
@@ -137,7 +137,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 《犹大忏悔》这幅画中，伦勃朗统一配色，运用点光源技法，将光线铺满这个空间。犹大在右下角合十忏悔，视线注视着出卖基督的银币，而光也合情合理的打在了钱币上，暗示了主题。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The_Penitent_Judas_Returning_the_Thirty_Pieces_of_Silver.png" alt="The Penitent Judas Returning the Thirty Pieces of Silver" style="zoom:80%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The_Penitent_Judas_Returning_the_Thirty_Pieces_of_Silver.png" alt="The Penitent Judas Returning the Thirty Pieces of Silver" style="zoom:80%;" loading="lazy" decoding="async">
 
 艺术评论家老惠更斯评价这两位才华横溢，是荷兰可以与意大利艺术家相比较的两位。伦勃朗的笔法更加细腻，列文则更有表现力和创造性。两个年轻人唯一的问题是太自信了。在当时，艺术家在一生中都至少应该去一次意大利来一场精神上的朝圣与艺术的游学，可是这两位却说：我们不用去意大利！
 
@@ -158,7 +158,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 年轻的伦勃朗对老年的姿态也颇有研究，1629年，他画了一系列的头像画「Tronie」，这类画不像肖像画正式，与被画者的身份无关，也是在这时，伦勃朗学会了对皮肤细致的刻画，也为他以后的群像画打下基础。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/StudyOfOld.png" style="zoom:45%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/StudyOfOld.png" style="zoom:45%;" loading="lazy" decoding="async">
 
 不仅如此，在生活中伦勃朗也会捕捉平常生活中的景象，在他的手稿上寥寥数笔，记录下生活中的瞬间：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Beggar.png" alt="" loading="lazy" decoding="async">
@@ -169,7 +169,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 安德梅达是埃塞俄比亚国王刻甫斯「Cepheus」和王后卡西奥佩娅Cassiopeia 的女儿。王后常常夸耀自家女儿，说她比所有的海中女神都要美丽。海神波塞冬听到后，派遣海怪去摧毁埃塞俄比亚。刻甫斯没有办法只好将安德梅达献给海怪。恰巧珀耳修斯路过，国王夫妇恳求他救出他们的女儿，作为条件他可以娶安德罗墨达为妻，并成为埃塞俄比亚的国王。珀尔修斯看见公主时，她的手臂正被拴在坚硬的岩石上，全身赤裸。如果没有微风吹动她的头发，温暖的眼泪从她眼中夺眶而出，他会以为这就是一尊美丽的大理石雕像。最后珀耳修斯杀死了海怪并带走了安德梅达。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Andromeda_chained_to_the_Rocks.png" alt="Andromeda chained to the Rocks" style="zoom: 33%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Andromeda_chained_to_the_Rocks.png" alt="Andromeda chained to the Rocks" style="zoom: 33%;" loading="lazy" decoding="async">
 
 在过往的画家中，通常这个主题都会包含安德梅达、海怪与珀耳修斯。
 
@@ -189,8 +189,8 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 伦勃朗还收了一位徒弟，Gerrit Dou。徒弟窦将伦勃朗的光影技巧与虚空派结合，开创了莱顿画派。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/GerritDou.png" alt="Gerrit·Dou" style="zoom:20%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/GerritDou.png" alt="Gerrit·Dou" style="zoom:20%;" loading="lazy" decoding="async">
 
 他对物体的质感有着独特的把握，也擅长使用障眼法来构造画面。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/DouPrint.png" alt="Dou's Paintings" style="zoom:15%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/DouPrint.png" alt="Dou's Paintings" style="zoom:15%;" loading="lazy" decoding="async">

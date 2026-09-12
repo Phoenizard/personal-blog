@@ -15,8 +15,6 @@
 "sourceFile": "CwCLearning.md"
 ---
 
-# 卷积通道竞争学习 (CwC) 算法部署笔记
-
 该算法通过**通道维度的竞争机制**实现完全无反向传播的卷积网络训练。其核心思想是将特征图划分为类别相关的通道组，通过最大化目标类别的激活强度来引导网络自主学习特征，摆脱了对全局梯度和负样本生成的依赖。
 
 ---
@@ -45,6 +43,7 @@
 - $S$：单个类别的通道组大小，计算为 $S = C_{in}/J$ 或 $S = C_{out}/J$
 - $x_j, \hat{y}_j$：第 $j$ 个类别的输入和输出特征子集
 - $\hat{S}_j$：第 $j$ 个类别的专家卷积核权重
+
 ---
 
 ## 2. 详细算法流程
@@ -54,6 +53,7 @@
 将输入特征图 $Y \in \mathbb{R}^{N \times C \times H \times W}$ 沿通道维度切割成 $J$ 个独立子集。
 
 - 每个子集 $\hat{Y}_j \in \mathbb{R}^{N \times S \times H \times W}$ 的通道大小为 $S$
+
 ### 第二步：计算专家输出 (Expert Computation)
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_0b282037.png" alt="" loading="lazy" decoding="async">
 
@@ -78,17 +78,19 @@ $$
 利用 Softmax 机制在通道间引入竞争，不再需要生成负样本：
 
 1. **提取正优度** $g_n^+$：通过掩码矩阵从 $\mathbf{G}$ 中获取对应样本真实标签 $z_n$ 的列分值
-  - 定义二值标签掩码 $\mathbf{Z} \in \{0, 1\}^{N \times J}$，其中：
-$$
-Z_{n,j} = \begin{cases} 1, & \text{if } z_n = j \\ 0, & \text{otherwise} \end{cases}
-$$
+   - 定义二值标签掩码 $\mathbf{Z} \in \{0, 1\}^{N \times J}$，其中：
 
-  - 正优度计算：$\mathbf{g}^+ = \mathbf{G} \cdot \mathbf{Z}^T$
-  - 负优度计算：$\mathbf{g}^- = \mathbf{G} \cdot (\mathbf{1} - \mathbf{Z}^T)$
-1. **计算** $L_{CwC}$：
-$$
-L_{CwC} = -\frac{1}{N} \sum_{n=1}^{N} \log \left( \frac{\exp(g_{n}^{+})}{\sum_{j=1}^{J} \exp(G_{n,j})} \right)
-$$
+     $$
+     Z_{n,j} = \begin{cases} 1, & \text{if } z_n = j \\ 0, & \text{otherwise} \end{cases}
+     $$
+
+   - 正优度计算：$\mathbf{g}^+ = \mathbf{G} \cdot \mathbf{Z}^T$
+   - 负优度计算：$\mathbf{g}^- = \mathbf{G} \cdot (\mathbf{1} - \mathbf{Z}^T)$
+2. **计算** $L_{CwC}$：
+
+   $$
+   L_{CwC} = -\frac{1}{N} \sum_{n=1}^{N} \log \left( \frac{\exp(g_{n}^{+})}{\sum_{j=1}^{J} \exp(G_{n,j})} \right)
+   $$
 
 > 该函数强制模型增加正确类别的置信度，同时抑制错误类别的得分。
 
@@ -101,9 +103,10 @@ $$
 1. **并行初始化**：所有 CFSE 层同时启动训练，不进行梯度跨层回传
 1. **局部更新**：每一层仅根据自身的 $L_{CwC}$ 产生的梯度更新本层参数
 1. **分步冻结**：
-  - 监测每一层的性能表现
-  - 当某一层性能达到平台期（Plateau）时，停止该层权重更新
-  - 冻结后的层为后续层提供稳定且经过精炼的特征输出
+   - 监测每一层的性能表现
+   - 当某一层性能达到平台期（Plateau）时，停止该层权重更新
+   - 冻结后的层为后续层提供稳定且经过精炼的特征输出
+
 ---
 
 ## 4. 算法原理解析
@@ -111,4 +114,5 @@ $$
 - **通道即类别**：CwC 强制将神经网络的通道与特定的语义类别挂钩。通过 $L_{CwC}$ 的约束，模型学会在看到特定物体时，让对应的通道组产生最强的激活。
 - **空间与语义分离**：标准卷积层用于学习联合特征，而分组卷积层则专门提取类内特征并划分类别空间。
 - **高效与透明**：分组卷积显著降低了计算开销。由于每一层都能独立分类，这种架构具有极高的透明度，方便观察模型对各维度的响应情况。
+
 **部署建议**：在推理阶段，若追求极致轻量化，可选用 **GA-pred (全局平均预测器)** 直接根据最后一层的优度值分布输出类别，无需任何复杂的全连接层。

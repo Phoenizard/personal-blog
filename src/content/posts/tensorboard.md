@@ -83,7 +83,7 @@ input = x
 writer.add_graph(model, input)
 ```
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/%E6%A8%A1%E5%9E%8B%E7%BB%93%E6%9E%84%E5%AE%9E%E4%BE%8B.png" style="zoom:50%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/%E6%A8%A1%E5%9E%8B%E7%BB%93%E6%9E%84%E5%AE%9E%E4%BE%8B.png" style="zoom:50%;" loading="lazy" decoding="async">
 
 ``` python
 critertion = torch.nn.MSELoss()

@@ -80,7 +80,7 @@ if(!ok) cout << "Track Lost" << endl;
 
 在RM中，追踪算法运用于装甲板的识别和追踪中，代码逻辑如下：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/KCF流程图.png" alt="KCL流程图" style="zoom:30%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/KCF流程图.png" alt="KCL流程图" style="zoom:30%;" loading="lazy" decoding="async">
 
 #### 代码实现
 

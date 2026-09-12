@@ -86,7 +86,7 @@ print(data[:5]) # 打印前5个数据
 [[1.4, 0.2], [1.4, 0.2], [1.3, 0.2], [1.5, 0.2], [1.4, 0.2]]
 ```
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/iris.png" style="zoom:67%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/iris.png" style="zoom:67%;" loading="lazy" decoding="async">
 
 在K-means算法前，还需要定义两个函数，计算距离与计算组的中心对象，这里我们使用欧式距离：
 
@@ -188,7 +188,7 @@ plt.scatter(petalLength, petalWidth, c=colors_p)
 plt.show()
 ```
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MyKmeans.png" style="zoom:67%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MyKmeans.png" style="zoom:67%;" loading="lazy" decoding="async">
 
 ### 选择K值
 
@@ -225,7 +225,7 @@ plt.show()
    plt.show()
    ```
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MySSE.png" style="zoom:50%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MySSE.png" style="zoom:50%;" loading="lazy" decoding="async">
 
 ### Sklearn 实现K-means
 
@@ -256,7 +256,7 @@ plt.scatter(petalLength,petalWidth, c=colors_p)
 plt.show()
 ```
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/skl-kmeans.png" style="zoom:67%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/skl-kmeans.png" style="zoom:67%;" loading="lazy" decoding="async">
 
 同时，由于手写K-means中随机数对结果波动较大，我们可以通过封装的k-means库重新查看一下SSE，引证手肘法选k值：
 
@@ -273,4 +273,4 @@ plt.plot(X,SSE,'o-')
 plt.show()
 ```
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/SSE.png" style="zoom:67%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/SSE.png" style="zoom:67%;" loading="lazy" decoding="async">

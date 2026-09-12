@@ -37,7 +37,7 @@
 
 #### Step 2: 奖励模型（Reward Model）
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_2.png" style="zoom:50%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_2.png" style="zoom:50%;" loading="lazy" decoding="async">
 
 - {Prompt, Completion} → 奖励模型（Reward Model）（推理）→ 标量（Scaler），表示这个完成度如何
 - 奖励模型的推理本质上是一个回归任务，其训练目标是：
@@ -59,7 +59,7 @@
   - {Prompt, Completion} → Score
 - 学习目标是获得最高分数的生成策略（Policy），学习方法为近端策略优化（Proximal Policy Optimization, PPO）。
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_3.png" style="zoom:50%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_3.png" style="zoom:50%;" loading="lazy" decoding="async">
 
 ### 代码实践
 
@@ -94,7 +94,7 @@
 
 RLHF Pipeline就是对下图流程的复现：
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_4.png" style="zoom:33%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_4.png" style="zoom:33%;" loading="lazy" decoding="async">
 
 在实例中使用了谷歌云Pipeline平台，Pipeline由yaml文件定义，是一个完整了RLHF流程，我们需要导入平台并且准备好数据的路径。训练使用Llama2作为基座模型。
 
@@ -170,7 +170,7 @@ parameter_values={
 
 - 训练奖励模型损失函数: 收敛较好
 
-<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_5.png" style="zoom:40%;" />
+<img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_5.png" style="zoom:40%;" loading="lazy" decoding="async">
 
 - PPO训练曲线
 

@@ -3,11 +3,19 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
-const hiddenLegacyUrls = new Set([
+const excludedSitemapUrls = new Set([
   'https://www.phzd39jk.online/2022/08/23/hello-world/',
   'https://www.phzd39jk.online/2022/08/23/更新日志/',
   'https://www.phzd39jk.online/2022/08/25/pictureTest/',
   'https://www.phzd39jk.online/2026/01/25/Test-Page/',
+  'https://www.phzd39jk.online/archives/2023/page/2/',
+  'https://www.phzd39jk.online/archives/page/2/',
+  'https://www.phzd39jk.online/archives/page/3/',
+  'https://www.phzd39jk.online/archives/page/4/',
+  'https://www.phzd39jk.online/categories/学习笔记/page/2/',
+  'https://www.phzd39jk.online/categories/学习笔记/page/3/',
+  'https://www.phzd39jk.online/categories/测试文件/',
+  'https://www.phzd39jk.online/contact/',
 ]);
 
 // https://astro.build/config
@@ -18,7 +26,7 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => !hiddenLegacyUrls.has(decodeURI(page)),
+      filter: (page) => !excludedSitemapUrls.has(decodeURI(page)),
     }),
   ],
   markdown: {
