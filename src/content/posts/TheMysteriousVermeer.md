@@ -27,12 +27,14 @@
 
 ##### View of Delft
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/View_of_Delft.png" alt="View of Delft" loading="lazy" decoding="async">
+
 #### Vermeer’s Early Works
 
 维米尔的早期作品包括了女性与家庭，其中穿插着圣经与神话题材。
 
 ##### Diana and her Nymphs
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Diana_and_her_Nymphs.png" alt="" loading="lazy" decoding="async">
+
 维米尔这幅《狄安娜和仙女》同样绘制的是月神狄安娜在森林中洗浴的情景，维米尔从作画开始就擅长绘制女性。狄安娜在这幅画中与伦勃朗的拔士巴有异曲同工之妙，都展现了忧郁之感。据史料研究，维米尔把忧郁之情寄托于画面中旨在纪念他的学徒，荷兰画家卡雷尔。他曾与卡雷尔一起研究绘画中的视觉陷阱，卡雷尔的《代尔夫特风景》就是在展现一种独特的视觉效果，可惜的是当时代尔夫特的火药库发生爆炸，卡雷尔丧生于此。在卡雷尔逝世那年，维米尔画了狄安娜，将自己的悲伤暗藏在画中的人物之中。
 
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Carel_Fabritius.png" style="zoom:30%;" />

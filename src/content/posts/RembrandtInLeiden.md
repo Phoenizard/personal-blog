@@ -66,6 +66,7 @@
 
 估计没有人会比伦勃朗更加喜欢画自画像，据统计他一生完成了100多幅自画像，其中他对表情的研究更是出神入化，在他早期曾给自己画过一些列不同表情的自画像：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/SelfPortraitRembrandt.png" alt="" loading="lazy" decoding="async">
+
 除了伦勃朗，同时期北方还有三大画家也曾绘制过自画像，分别是凡艾克、鲁本斯和丢勒：
 
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/North_Portrait2.png" style="zoom:45%;" />
@@ -90,6 +91,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 俄瑞斯忒斯与皮拉德斯这幅作品是由伦勃朗的第二位师傅Pieter Lastman在1614年创作。俄瑞斯忒斯为父亲报仇弑母后，为了逃离复仇女神的追杀，他们向太阳神阿波罗寻求庇护，于是阿波罗要求他们去将月神黛安娜的雕像取回雅典城。他和皮拉德斯随机前往神殿偷走神像，不过两人立刻被人们囚禁起来，按照当地的习俗，所有陌生人都应直接献给阿尔忒弥斯。当时，负责献祭的阿耳忒弥斯女神是俄瑞斯忒斯的妹妹伊菲革涅亚，她提出可以放一个人帮他把从希腊寄来的信带回家。画面正描述的是朋友两人为争论留下来牺牲喋喋不休的场景，两人都想让对方去送信，让自己留下。最后俄瑞斯忒斯拒绝离开，让皮拉德斯拿走那封信，而他自己留下来等着被杀。皮拉德斯最终同意了，但这封信让俄瑞斯忒斯认出了伊菲革涅亚，并暴露了自己。三人携着阿尔忒弥斯的神像一起成功逃走。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Orestes_and_Pylades_Disputing_at_the_Altar.png" alt="Pieter Lastman" loading="lazy" decoding="async">
+
 > Lastman’s densely composed compositions, his bright colours and the expressive gestures of his figures – all had an impact on the young Rembrandt.
 
 祭坛的浓烟升起，将画面分为左右两个部分：画中左侧的两人正是俄瑞斯忒斯和皮拉德斯，两人穿着一黑一白，在为谁流下争论不休。在画面右侧的女祭司手拿书信，入迷般的看着两者的争论，她从未见过会有人为了送死而争辩如此激烈。在右侧画面的背景中，有一座月牙形角的雕像便是月神的神像。
@@ -102,6 +104,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 在与第二个师傅学习了半年，伦勃朗回家成为独立画家，开展了自己的画室。据史料记载，第一幅伦勃朗的历史画是Palamedes before Agamemnon，伦勃朗在第一次历史画中就展现了极强的艺术水准，他完成这幅画时仅仅20岁，在完成画作后，他也为自己的画作属上了名字。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Palamedes_before_Agamemnon.png" alt="Palamedes before Agamemnon" loading="lazy" decoding="async">
+
 在特洛伊战争开始之前，阿伽门农派遣说客帕拉蒙德斯去说服奥德修斯参战，奥德修斯不愿参战装疯卖傻，用一匹驴和一匹牛去耕地，只见耕车横冲直撞毁坏田地。帕拉蒙德斯当然知道奥德修斯是故意如此，就拉来他儿子站在车前，奥德修斯只好赶紧牵住车辆，被迫参战。奥德修斯一直记恨这件事，在随后他在阿伽门农面前陷害帕拉蒙德斯，最后帕拉蒙德斯被处以叛国罪被乱石扔死。
 
 在画中，身着红衣跪在地上眼神惊慌的便是帕拉蒙德斯，他有口莫辨，惊慌失措；右边站着的便是奥德修斯，他举起右手，似乎在一一列举帕拉蒙德斯的罪行；很有意思的是他将自己的形象也画在了阿伽门农的右侧，好似自己也在现场，经历着伟大的历史。在色彩的运用上，显然也是深得第二位师傅的技巧，在群像中将主要人物刻画得惟妙惟肖。
@@ -112,6 +115,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 托比特的忏悔是同年伦勃朗又一幅历史画，故事选自天主教圣经次经的多俾亚传[Book of Tobias]。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Tobit_and_Anna_with_the_Kid_Goat.png" alt="Tobit and Anna with the Kid Goat" loading="lazy" decoding="async">
+
 托比拖是虔诚的老教徒，可在他老年时，他双目失明。有一天他的妻子Anna抱来一头羊，说是买来的。可是托比拖怀疑是他的妻子偷来的并且斥责他的妻子。事后他发现妻子并没有偷这只羊，他坐在椅子上忏悔，“我失明了，也使我的心失明了”。画面中，伦勃朗对服饰的刻画赏心悦目，他对油画的透明度与黏稠度进行了改良并运用到了火焰与布料上，在当时伦勃朗就已经很擅长表达这种细节了。伦勃朗在这幅画作中还突出了生活气息，如果不说是托比拖，说是农民的日常景色也无妨。
 
 #### Rembrandt's Classment: Lievens
@@ -120,6 +124,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 ##### The Banquet of Esther and Ahasuerus
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/TheBanquetofEstherandAhasuerus.png" alt="The Banquet of Esther and Ahasuerus" loading="lazy" decoding="async">
+
 从这幅画中，以斯帖位于画面中央，也是光线最亮的位置，而其一手指向军官，指责其的过失，而亚哈随鲁侧身对军官怒目而视，一手攥拳。而军官则成为众矢之地，只留下了背影来刻画其惊恐的神色。华丽的衣饰、强烈的光线对比与鲜艳的配色非常具有巴洛克艺术风格。
 
 伦勃朗与这位师兄关系甚好，两人相互学习合作作画，甚至共处一个画室，两人还给对方分别作了肖像。
@@ -140,6 +145,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 伦勃朗还有一幅《财主的寓言》也印证了老惠更斯的评论。整个场景被花烛所照亮，贪婪的财主看着手中的金币。书页的质感细腻的体现出来，伦勃朗用刀刮在画面中挂出了书的褶皱。同时，在服装与面容上，伦勃朗有意的去除了他的笔触，把奢侈的袍子精细的刻画出来。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The_rich_Man_from_Christ’s_Parable.png" alt="The Rich Man from Christ’s Parable" loading="lazy" decoding="async">
+
 > Vanitas vanitatum omnia vanitas. 虚空的虚空，一切都是虚空。
 >
 > ——传道书
@@ -156,6 +162,7 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 不仅如此，在生活中伦勃朗也会捕捉平常生活中的景象，在他的手稿上寥寥数笔，记录下生活中的瞬间：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Beggar.png" alt="" loading="lazy" decoding="async">
+
 而正是如此，伦勃朗开始对传统题材进行了大胆的创作。他将过去中刻板的完美的形象都生活化，表达的人物都更加贴近于现实（甚至是不完美的），他的安德梅达更是在当时引起了众多的讨论。
 
 ##### Andromeda chained to the Rocks
@@ -168,10 +175,12 @@ Jacob van Swanenburgh是他的第一位师傅，虽然这位师傅的绘画名�
 
 「左下角：鲁本斯作；右侧：提香作」
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/AndromedaInHistory.png" alt="" loading="lazy" decoding="async">
+
 可是伦勃朗把一个称不上好看的裸体放在画面中，眼神绝望的看着右侧。她看到的究竟是海怪还是珀耳修斯我们不得而知，但是这样去刻画这个主题整个历史上都是空前绝后的。
 
 ##### The Painter in his Studio
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The_Painter_in_his_Studio.png" alt="The Painter in his Studio" loading="lazy" decoding="async">
+
 画室里的艺术家是伦勃朗在1629年完成的，这幅画把艺术家抽象成了客体，而面前的画架成为了主体。画家凝视着画布，好似揣测着画面整体的布局。这是伦勃朗，也是艺术家认可的一种工作状态，荷兰语中形容为"uyt den gheest"，对应着汉语中的胸有成竹。伦勃朗将自己的脸也画在了画中，可能是对自己做画的反思与描绘。
 
 

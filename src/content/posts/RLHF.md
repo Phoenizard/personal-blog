@@ -19,6 +19,7 @@
 
 强化学习人类反馈（Reinforcement Learning from Human Feedback, RLHF）是一种通过结合强化学习和人类反馈来优化模型性能的方法。RLHF特别适用于那些**主观性强、没有明确目标的任务**，例如生成文本摘要、回答开放性问题等。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RLHF_1.png" alt="" loading="lazy" decoding="async">
+
 ### RLHF Process
 
 #### Step 1: 创建偏好数据集（Preference Dataset）

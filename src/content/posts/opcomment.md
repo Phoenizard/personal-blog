@@ -20,8 +20,10 @@
 
 ### 先来看看原P们<span class="heimu" title="你知道的太多了">的丑态</span>
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/IMG_2245.JPG" alt="" loading="lazy" decoding="async">
+
 > 环球港必胜客餐厅
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/原1.png" alt="" loading="lazy" decoding="async">
+
 > 瑞红坊必胜客餐厅
 
 #### 事情经过
@@ -30,6 +32,7 @@
 
 在12点30左右，店家开始叫号（就是那种从01开始的那种）。主播看着自己手上的77号感觉有点崩溃
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/原2.png" alt="" loading="lazy" decoding="async">
+
 大概在1点半左右，主播做出重大决定，前往KFC先垫点吃的
 
 > 到达原P聚集处——必胜客

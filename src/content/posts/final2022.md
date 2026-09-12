@@ -32,8 +32,10 @@
 
 算是第一次了解中国的虚拟歌姬洛天依了，虽然在很多场合还是带着一股“社会主义”，不过在国内的创作环境下也是难免的。不如说是很多平凡的国内小P主将洛天依的形式立体化，令人欣慰。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1851672472555_.pic.jpg" alt="洛天依开天神话" loading="lazy" decoding="async">
+
 从会场里把洛天依的手办买回来咯，就叫小傻吧。（图中左一）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1881672472695_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 #### 动漫星城
 ---
 - 坐标：广州 No.1, Jixiang Road
@@ -42,19 +44,26 @@
 
 和群友去广州的目的地之一，广州动漫星城。（天气不太好，不过室内的地方为什么要在意天气呢）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1981672473491_.pic_hd.jpg" alt="动漫星城" loading="lazy" decoding="async">
+
 先看看群友最爱的米库女士吧
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1891672473290_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1961672473290_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 Animate的看板娘涩谷香音
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1901672473290_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 令人感慨，自己当时还看星团。现在是彻底裂啦——（开香槟咯）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1911672473290_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 主播甚至买了几个诈骗货
 （唐可可，没有你我怎么活——）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1951672473290_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 买的时候掌柜还放着基本杂志，随便拿了一本发现东西还不少
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1941672473290_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1931672473290_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 草......（怎么不见彩啊）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1921672473290_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 总体来说成分很多，革命尚未成功...就当是小漫展来逛了吧！什么时候上海也能整一个大二次元集市啥的。
 
 
@@ -64,24 +73,33 @@ Animate的看板娘涩谷香音
 - 时间：2022-09-05
 ---
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1991672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 想不到是在常去的思南公馆里面，本来以为只有一个思南书局，想不到里面的咖啡馆也值得一去。就是...感觉邦要倒了，可能是时间不对，进去了基本就没什么人。
 
 山吹面包房（误）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2001672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 进了店还是一个屏幕几排座位，上面显然是社死打歌的。本来还是有点兴趣去搓一把的，发现上面是手机还没有防滑垫就不太想弄了。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2051672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 看看菜单，警惕消费陷阱
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2021672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 其实饮料还不错
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2041672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 冰淇淋嘛多少就有点抽象
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2071672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 好像拿走这个沙绫——
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2031672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 还是看看白葱吧
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2081672474434_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 临走的时候从楼梯口下去的，看到橱窗是真不错。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2011672474331_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 #### 社团招募的二次元
 ---
 - 坐标：UNNC
@@ -89,12 +107,16 @@ Animate的看板娘涩谷香音
 ---
 一些现视研的摊子
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2091672476493_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2111672476493_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 捕捉野生自闭fu
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2101672476493_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 看看术力口群的群HOMO吧
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2121672476493_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 拉近一下镜头，先辈Suki！
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2131672477175_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 #### 魔法未来十周年
 ---
 - 坐标：UNNC图书馆
@@ -103,16 +125,22 @@ Animate的看板娘涩谷香音
 
 魔法未来十周年观影会，术力口群组织策划
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2141672481700_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 看看南小二的米库女士
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2161672481700_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2151672481700_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 被撅珍贵影像
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2201672481700_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2191672481700_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 专心致志的崇明前辈，十分甚至九分满意
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2171672481700_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2181672481700_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2231672481717_.pic.jpg" alt="" loading="lazy" decoding="async"><img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2211672481700_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 我看我自己
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2251672481717_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 还有一张术力口群合影
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/2221672481700_.pic.jpg" alt="" loading="lazy" decoding="async">
+
 ### 番剧动漫
 
 #### 上半年
@@ -121,6 +149,7 @@ Animate的看板娘涩谷香音
 
 上半年冬天看的几部番可以说质量非常高，本人也是非常的看重。第一部要谈的就是《白色相簿1》
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/v2-69af0443fdb28d5336d42169419e2147_r.jpg" alt="" loading="lazy" decoding="async">
+
 > 冬天的相簿总是如此洁白，让人心中不适。
 > 
 > 冬日的街道，寒冷的风中，传来的歌声使人停住了脚步。
@@ -143,6 +172,7 @@ Animate的看板娘涩谷香音
 
 接下来想说的是《罪恶王冠》吧。看完只有一个感觉，男主真帅，女主真好看，音乐真不错，ryo是神，很过瘾。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/18d8bc3eb13533fa9d3f2f32afd3fd1f41345b24.jpg" alt="" loading="lazy" decoding="async">
+
 这部番没有上一部那么严肃，但是谁不爱看中二少年拥有王之力后为了妹子奉献自我拯救世界呢。
 
 很多人说这个烂尾了，但是在我心里就是最屌最帅的。
@@ -161,6 +191,7 @@ Animate的看板娘涩谷香音
 
 （果然神番都离不开EGOIST）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/1280px-Psycho_Pass_10th_Anniversary.jpg" alt="" loading="lazy" decoding="async">
+
 >
 > 你看得到我们的颜色吗，西比拉系统？
 >

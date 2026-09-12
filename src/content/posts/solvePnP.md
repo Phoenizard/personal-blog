@@ -133,6 +133,7 @@ $ t $一共有12维，最少通过6对匹配点即可实现增广矩阵$T=[R|t]$
 
 在PnP问题中，如果把物体看作是世界坐标的原点，那么求解相机相对于世界坐标原点的位姿就等价于求解了相机与物体的相对位置。对于一个典型的PnP问题，可以利用`opencv4`中自带的`solvePnP()`函数实现，在实践中，需要获得物体的像素坐标，并且以物体为中心，建立世界坐标系。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/graph.png" alt="" loading="lazy" decoding="async">
+
 作者在实践中是在ROS系统中获取了Realsense D455摄像头的`topic`来获取的摄像头画面。以下代码都需要：
 
 ```c++

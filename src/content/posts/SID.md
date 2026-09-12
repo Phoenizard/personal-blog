@@ -21,6 +21,7 @@
 
 ## 网络架构
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_cb52bc15.png" alt="" loading="lazy" decoding="async">
+
 ### 整体结构
 
 ```plain text
@@ -201,7 +202,7 @@ $$
 \frac{\partial \mathcal{L}_{\text{total}}}{\partial w_1} = \sum_{i=1}^{L} \frac{\partial \mathcal{L}_i}{\partial w_1} 
 $$
 
-**关键点: **$\sum_i \frac{\partial \mathcal{L}_i}{\partial z}$ **可并行计算,**但 $\frac{\partial f_3}{\partial h_2} \cdot \frac{\partial f_2}{\partial h_1} \cdot \frac{\partial f_1}{\partial w_1}$ **必须串行, **这部分复杂度与 BP 相同
+**关键点:** $\sum_i \frac{\partial \mathcal{L}_i}{\partial z}$ **可并行计算，**但 $\frac{\partial f_3}{\partial h_2} \cdot \frac{\partial f_2}{\partial h_1} \cdot \frac{\partial f_1}{\partial w_1}$ **必须串行，**这部分复杂度与 BP 相同
 
 ---
 

@@ -67,6 +67,7 @@
 
 ##### The Syndics of the Drapers’ Guild of Amsterdam
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The-Syndics-of-the-Drapers-Guild-of-Amsterdam.png" alt="" loading="lazy" decoding="async">
+
 布料商人行会邀请伦勃朗绘制其董事会群像。画面中一共有六个人，其中五位是质检布料员，而最后一位站在最后的是管家。其中，一个人正在站起来，伦勃朗依然做到把静态的群像画的富有动感。前五位人物共同看向前方，似乎画面外忽然发生着什么事情。在X光的检测中，伦勃朗多次改动这幅画中人物的姿态，煞费苦心的在故事中体现静态的群像。
 
 #### A Parable	
@@ -97,4 +98,5 @@
 
 ##### Last Self-Portraits: Self-Portraits in 1669
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/sp1669.png" alt="" loading="lazy" decoding="async">
+
 这是63岁的伦勃朗给自己作的自画像。也是在所有自画像中，眼神最明亮，最精锐与最坚定的一幅作品。眼睛是艺术家观察世界，表达时间最重要对伙伴，似乎突出了自己用眼睛探索着世界的一切。

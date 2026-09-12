@@ -114,8 +114,10 @@ writer.close()
 
 -   不同同激活函数下的训练过程：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Screenshot%202024-07-23%20at%2014.14.24.png" alt="" loading="lazy" decoding="async">
+
 -   Sigmoid激活函数下参数训练的范数变化：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0%E7%9B%91%E6%8E%A7.png" alt="" loading="lazy" decoding="async">
+
 ### 对比Wandb与Tensorboard
 
 -   Tensorboard相比于Wandb在绘制模型结构这个功能上更加简单

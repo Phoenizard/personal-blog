@@ -44,11 +44,14 @@
   * <span class="heimu" title="你知道的太多了">三元牌对越多越好，甚至能误打误撞做成小三元
 * 一杯口：一组相同的顺子
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/一杯口.png" alt="" loading="lazy" decoding="async">
+
 * 平和：和牌时只有顺子，雀头不能是自风或场风或三元牌
 * 对对和[二番]:全是刻子、杠子
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/对对和.png" alt="" loading="lazy" decoding="async">
+
 * 七对子[二番]:七副对子(只能门前清)
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/七对子.png" alt="" loading="lazy" decoding="async">
+
 * 混一色[不吃不碰三番/二番]:同花色的牌+字牌
 * 清一色[不吃不碰六番/五番]
 

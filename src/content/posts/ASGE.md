@@ -19,6 +19,7 @@
 
 该算法结构模仿VGG的Block思想，提出了带有Adaptive Spatial Goodness Encoding的Block模块：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_c2dd9413.png" alt="" loading="lazy" decoding="async">
+
 ## Block Structure
 
 - 输入X_i为多通道矩阵数据(H, W, c)

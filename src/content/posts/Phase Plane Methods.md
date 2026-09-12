@@ -121,6 +121,7 @@ $$
 
 由于特征值共轭，所以在实数部分两者一致，进一步模长随着时间变化的趋势一致，即同时趋向无穷或者0随着时间的变大，在图像上，表达为螺旋状：
 <picture><source srcset="/media/phase-plane/Screenshot_2024-04-26_at_23.56.46.avif" type="image/avif"><source srcset="/media/phase-plane/Screenshot_2024-04-26_at_23.56.46.webp" type="image/webp"><img src="/media/phase-plane/Screenshot_2024-04-26_at_23.56.46.png" alt="左图解趋向于无穷，代表实部为正数，Unstable Spiral；右侧趋向于0，为负数, Stable Spiral" loading="lazy" decoding="async"></picture>
+
 左图解趋向于无穷，代表实部为正数，Unstable Spiral；右侧趋向于0，为负数, Stable Spiral
 
 当实部为0时，我们认为这是 linear centre，(x, y) 随着时间变化为周期运动，称之为：conserved quantity
@@ -159,19 +160,23 @@ $$
 
 我们称这组解为**coexistence equilibrium state，**即两个种族的共生状态。但是这个解并不是一直成立，因为我们定义x, y都是大于等于0的。所以𝛼与𝛽应**同时**在（0，1）之间或者**同时**在(1, +∞), 才存在这个平衡点。
 <picture><source srcset="/media/phase-plane/Screenshot_2024-04-27_at_00.56.47.avif" type="image/avif"><source srcset="/media/phase-plane/Screenshot_2024-04-27_at_00.56.47.webp" type="image/webp"><img src="/media/phase-plane/Screenshot_2024-04-27_at_00.56.47.png" alt="Equilibrium Point and Jacobian Matrix" loading="lazy" decoding="async"></picture>
+
 Equilibrium Point and Jacobian Matrix
 
 ## Step 2: Classify the equilibrium points
 <picture><source srcset="/media/phase-plane/256c6741-8e0a-4d0e-915d-8b4121776351.avif" type="image/avif"><source srcset="/media/phase-plane/256c6741-8e0a-4d0e-915d-8b4121776351.webp" type="image/webp"><img src="/media/phase-plane/256c6741-8e0a-4d0e-915d-8b4121776351.png" alt="Screenshot 2024-04-27 at 01.04.29.png" loading="lazy" decoding="async"></picture>
+
 > Invariant set：A set of points $S \in R^2$  is an invariant set if $(x,y) \in S$ at some time t implies that $(x,y) \in S \text{ for } ∀t.$对于这个模型来说，x, y轴就是Invariant Set
 > 
 
 ### Step 3: 相平面绘制
 <picture><source srcset="/media/phase-plane/e250e020-d6fc-4924-bb7a-18f5fd2588b0.avif" type="image/avif"><source srcset="/media/phase-plane/e250e020-d6fc-4924-bb7a-18f5fd2588b0.webp" type="image/webp"><img src="/media/phase-plane/e250e020-d6fc-4924-bb7a-18f5fd2588b0.png" alt="Screenshot 2024-04-27 at 01.10.40.png" loading="lazy" decoding="async"></picture><picture><source srcset="/media/phase-plane/Screenshot_2024-04-27_at_01.10.55.avif" type="image/avif"><source srcset="/media/phase-plane/Screenshot_2024-04-27_at_01.10.55.webp" type="image/webp"><img src="/media/phase-plane/Screenshot_2024-04-27_at_01.10.55.png" alt="Screenshot 2024-04-27 at 01.10.55.png" loading="lazy" decoding="async"></picture><picture><source srcset="/media/phase-plane/Screenshot_2024-04-27_at_01.11.05.avif" type="image/avif"><source srcset="/media/phase-plane/Screenshot_2024-04-27_at_01.11.05.webp" type="image/webp"><img src="/media/phase-plane/Screenshot_2024-04-27_at_01.11.05.png" alt="Screenshot 2024-04-27 at 01.11.05.png" loading="lazy" decoding="async"></picture><picture><source srcset="/media/phase-plane/5554fc6d-3a9c-4532-a8ff-375456c58def.avif" type="image/avif"><source srcset="/media/phase-plane/5554fc6d-3a9c-4532-a8ff-375456c58def.webp" type="image/webp"><img src="/media/phase-plane/5554fc6d-3a9c-4532-a8ff-375456c58def.png" alt="Screenshot 2024-04-27 at 01.11.24.png" loading="lazy" decoding="async"></picture>
+
 在最后的Case中，我们介绍一个概念：Basin of attraction：
 
 在相平面中，"吸引盆"（Basin of Attraction）是指一个动力系统中，对于一个给定的**稳定平衡点**或稳定**极限环**，所有从中起始最终趋向于该平衡点或极限环的初始条件的集合。简单来说，吸引盆是相空间中的一个区域，如果系统的状态从该区域内的任意点开始演化，随着时间的推移，它将逐渐靠近并最终达到稳定状态（如一个吸引子，可以是一个点、闭合轨道或是更复杂的集合）。
 <picture><source srcset="/media/phase-plane/6ea591aa-63b2-4b10-a79e-8bf45a97439a.avif" type="image/avif"><source srcset="/media/phase-plane/6ea591aa-63b2-4b10-a79e-8bf45a97439a.webp" type="image/webp"><img src="/media/phase-plane/6ea591aa-63b2-4b10-a79e-8bf45a97439a.png" alt="Screenshot 2024-04-27 at 01.15.15.png" loading="lazy" decoding="async"></picture>
+
 ## Second Order ODE
 
 对于二阶微分方程，我们也可以使用相平面法去探索物体的变化规律，单摆是一个简单的例子：
@@ -215,6 +220,7 @@ $$
 - An integral path that connects one **saddle point** to another is called a heteroclinic connection or **heteroclinic** orbit串联所有的Saddle Point
 - **Homoclinic path** ：过所有的平衡点的线
 <picture><source srcset="/media/phase-plane/Screenshot_2024-04-28_at_15.43.42.avif" type="image/avif"><source srcset="/media/phase-plane/Screenshot_2024-04-28_at_15.43.42.webp" type="image/webp"><img src="/media/phase-plane/Screenshot_2024-04-28_at_15.43.42.png" alt="Screenshot 2024-04-28 at 15.43.42.png" loading="lazy" decoding="async"></picture>
+
 根据定义，我们可以知道红色轨迹是**heteroclinic路径**，因为这条路径经过所有的**Saddle Point**
 
 当角度初始为小角度时，轨迹围绕Linear Center平衡点，在Limit Cycle中运动，即有周期性的简谐运动。当角度过大，或者q过大，则会做圆周运动，如蓝线所示。

@@ -83,11 +83,11 @@ for (const filename of postFiles) {
     const name = decodeURIComponent(encodedName);
     const stem = name.slice(0, -extname(name).length);
     const safeAlt = alt.replace(/"/g, '&quot;') || stem;
-    return `<picture><source srcset="/media/phase-plane/${stem}.avif" type="image/avif"><source srcset="/media/phase-plane/${stem}.webp" type="image/webp"><img src="/media/phase-plane/${name}" alt="${safeAlt}" loading="lazy" decoding="async"></picture>`;
+    return `<picture><source srcset="/media/phase-plane/${stem}.avif" type="image/avif"><source srcset="/media/phase-plane/${stem}.webp" type="image/webp"><img src="/media/phase-plane/${name}" alt="${safeAlt}" loading="lazy" decoding="async"></picture>\n`;
   });
   // Preserve every existing OSS URL verbatim. HTML image syntax is used only
   // so URLs containing spaces or parentheses remain unambiguous to Markdown.
-  body = body.replace(/^\s*!\[([^\]]*)\]\((https?:\/\/.+)\)\s*$/gm, (_, alt, url) => `<img src="${url}" alt="${alt.replace(/"/g, '&quot;')}" loading="lazy" decoding="async">`);
+  body = body.replace(/^\s*!\[([^\]]*)\]\((https?:\/\/.+)\)[ \t]*$/gm, (_, alt, url) => `<img src="${url}" alt="${alt.replace(/"/g, '&quot;')}" loading="lazy" decoding="async">\n`);
   for (const match of body.matchAll(/<img[^>]+src=["'](https?:\/\/[^"']+)["']/g)) remoteImages.add(match[1]);
   const publishedAt = data.date instanceof Date
     ? data.date.toISOString().replace('T', ' ').replace(/\.000Z$/, '')

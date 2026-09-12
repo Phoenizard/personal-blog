@@ -25,6 +25,7 @@
 
 ### 1.1 核心架构：CFSE Block
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_15d7d1c2.png" alt="" loading="lazy" decoding="async">
+
 网络由多个 **CFSE (Convolutional Feature Space Separation and Extraction)** 模块堆叠而成。每个模块包含两层卷积操作，旨在逐步分离特征空间。
 
 ```plain text
@@ -55,6 +56,7 @@
 - 每个子集 $\hat{Y}_j \in \mathbb{R}^{N \times S \times H \times W}$ 的通道大小为 $S$
 ### 第二步：计算专家输出 (Expert Computation)
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_0b282037.png" alt="" loading="lazy" decoding="async">
+
 在 **GroupConv** 层中，每一组输入只与对应的专家核运算，其本质是分块对角矩阵运算：
 
 $$
@@ -75,7 +77,7 @@ $$
 
 利用 Softmax 机制在通道间引入竞争，不再需要生成负样本：
 
-1. **提取正优度 **$g_n^+$：通过掩码矩阵从 $\mathbf{G}$ 中获取对应样本真实标签 $z_n$ 的列分值
+1. **提取正优度** $g_n^+$：通过掩码矩阵从 $\mathbf{G}$ 中获取对应样本真实标签 $z_n$ 的列分值
   - 定义二值标签掩码 $\mathbf{Z} \in \{0, 1\}^{N \times J}$，其中：
 $$
 Z_{n,j} = \begin{cases} 1, & \text{if } z_n = j \\ 0, & \text{otherwise} \end{cases}
@@ -83,7 +85,7 @@ $$
 
   - 正优度计算：$\mathbf{g}^+ = \mathbf{G} \cdot \mathbf{Z}^T$
   - 负优度计算：$\mathbf{g}^- = \mathbf{G} \cdot (\mathbf{1} - \mathbf{Z}^T)$
-1. **计算 **$L_{CwC}$：
+1. **计算** $L_{CwC}$：
 $$
 L_{CwC} = -\frac{1}{N} \sum_{n=1}^{N} \log \left( \frac{\exp(g_{n}^{+})}{\sum_{j=1}^{J} \exp(G_{n,j})} \right)
 $$

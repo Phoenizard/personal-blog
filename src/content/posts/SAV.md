@@ -479,6 +479,7 @@ $$
 
 #### 3.2.2 实验结果
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/exp1_loss_comparison.png" alt="" loading="lazy" decoding="async">
+
 **图3.1** 实验1的训练损失和测试损失对比。左图为训练损失，右图为测试损失，纵轴采用对数刻度。
 
 图3.1展示了六种优化算法在正弦余弦函数回归任务上的性能表现，结果呈现出显著的算法间差异。ExpSAV和IEQ自适应方法在该任务上未能收敛，ExpSAV的损失始终停留在约$10^1$量级，而IEQ自适应方法的损失更是保持在$10^6$量级的极高水平，两者在整个1000轮训练过程中几乎没有任何下降趋势。这一失败现象可能源于超参数设置不当（如学习率过小或辅助变量初始化不合理），或是算法在该特定问题结构下的固有局限性。
@@ -514,6 +515,7 @@ $$
 
 #### 3.3.2 实验结果
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/exp2_loss_comparison.png" alt="" loading="lazy" decoding="async">
+
 **图3.2** 实验2的训练损失和测试损失对比（二次函数回归）。左图为训练损失，右图为测试损失，纵轴采用对数刻度。
 
 二次函数回归任务的实验结果揭示了一个意外的现象。所有测试算法均未能在100轮训练周期内实现有效收敛。从图3.2可以观察到，训练损失停留在$10^1$到$10^2$量级，测试损失则保持在$10^2$量级，远未达到理想的低损失水平。这一实验失败的原因可能源于多个方面。
@@ -548,6 +550,7 @@ $$
 
 #### 3.4.2 实验结果
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/exp3_loss_comparison.png" alt="" loading="lazy" decoding="async">
+
 **图3.3** 实验3的训练损失和测试损失对比（高斯函数回归）。左图为训练损失，右图为测试损失，纵轴采用对数刻度。
 
 高斯函数回归实验揭示了算法性能与具体实现的复杂关系，结果再次出现意外。ExpSAV方法在该任务上未能有效收敛，训练损失仅从初始值微弱下降至约$10^{-2}$量级并停滞，测试损失更是保持在接近$10^0$量级，这是所有算法中表现最差的。这与论文原假设ExpSAV能够处理尖锐梯度的预期完全相反，进一步证实了该方法在当前参数配置下（$C=1, \lambda=0$）存在严重的适配性问题。
@@ -591,6 +594,7 @@ test_indices = torch.randperm(10000)[:2000]
 
 #### 3.5.2 实验结果
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/metrics_comparison.png" alt="" loading="lazy" decoding="async">
+
 **图3.4** 实验4的MNIST分类结果。左：训练损失，中：测试损失，右：测试准确率。
 
 | 算法 | 最终测试准确率 | 最终测试损失 | 训练完成度 |

@@ -45,10 +45,12 @@
 
 哈尔斯也深受卡拉瓦乔画派的影响，不仅仅是用色以及光线上的强烈对比反差，还将人物的神情戏剧化，夸张的表达人物一瞬间的舒展的面容。相比于伦勃朗刻画人脸的色彩渐变，哈尔斯在这两幅画中将红色与面容的颜色反差，更有戏剧性。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Frans_Hals_Boy Drinking.png" alt="" loading="lazy" decoding="async">
+
 ##### Portrait of Nicolaes Ruts
 
 让我们再看回伦勃朗，伦勃朗更显分寸感与自然感。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Portrait-of-Nicolaes-Ruts.png" alt="Portrait of Nicolaes Ruts" loading="lazy" decoding="async">
+
 这幅画是伦勃朗在阿姆斯特丹接到的第一单，是荷兰著名的贸易商人尼古拉斯·鲁斯。我们可以看到模特站在侧光前，在墙上他的背景被清晰的勾勒出来，白色花边的领口与毛织衣装显示出鲁斯的财富实力。伦勃朗还特意将面容上的褶皱给画出，刻画出一个肃穆庄严的形象。这幅画的成功也让伦勃朗逐渐成为荷兰肖像画的名人，1631到1635年，他还为鲁斯的其他同胞们作画，也成为伦勃朗重要的合作伙伴。
 
 ##### Portrait of Marten Soolmans and Oopjen Copit
@@ -75,8 +77,10 @@
 
 但伦勃朗对群像的理解可谓是颠覆性的，他摆脱了传统将每个人排练好，做好动作的群像手法，将群像生活化，戏剧化。我们说伦勃朗是一位伟大的剧作家，他会在他的每一幅画中加入一个故事，来表达他想描绘的。而这幅《蒂普医生的解剖课》让他名声大噪。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The-Anatomy-Lesson-of-Doctor-Nicolaes-Tulp.png" alt="The Anatomy Lesson of Doctor Nicolaes Tulp" loading="lazy" decoding="async">
+
 画中一条黑影把画面分割为两块，上面一侧的光线打在解剖医生上，而下面一侧光打亮了尸体，这是伦勃朗对光的使用，每个人都注视着蒂普医生，把课堂的紧张感与认真的神情刻画出来。图中可以看到，最后方的人物头上有帽子的痕迹，经过X光证实，伦勃朗在画这幅画的时候反复的修改过，也就是说伦勃朗观察了每个人的神情，并通过自己的想象，构造了这样一个教学的场景，使整个画面充实生动。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Andreas-vesalius.png" alt="Andreas Vesalius" loading="lazy" decoding="async">
+
 值得注意的细节是，正常的解剖顺序应该是从胸腔开始，打开人体的腹部。但是画中描绘的是蒂普医生结构手臂的情景，同时医生的左手弯曲，好像在展示什么。这一幕其实是致敬文艺复兴时期医学家安德鲁瓦萨里，他在《人体结构》中展示了手臂前臂的肌肉与拇指的弯曲相关，他也表明人与其他动物最大的不同就是只有人类的拇指是朝向侧面的。蒂普医生展示这样的动作正是在论述人作为高等动物的优越性。
 
 #### Rembrandt's Signature
@@ -93,14 +97,17 @@
 
 伦勃朗对他的妻子相当的疼爱，在结婚后，还经常把他的妻子画成花神的模样，为其留下众多肖像作品。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Saskia.png" alt="Saskia" loading="lazy" decoding="async">
+
 ##### View over the Amstel from the Rampart
 
 伦勃朗很快在阿姆斯特尔河边买了一件房，并从窗边描绘了河边美景。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/View-over-the-Amstel-from-the-Rampart.png" alt="View over the Amstel from the Rampart" loading="lazy" decoding="async">
+
 ##### Self-Portrait with Saskia in the Guise of the Prodigal Son
 
 29岁的伦勃朗正处名利双收的时候，他绘制了一幅更加大胆主题的自画像。他把自己画成是一个浪子，他的妻子坐在他的腿上，放荡不羁。两人都穿着16世纪的服装，男人是笑嘻嘻、醉醺醺的年轻人的形象，显然是打扮的有些过头了。作品的背景是浪子的圣经寓言。在这个寓言中，一个富人的次子得到了他的遗产份额，并将其带到了一个遥远的国家。在那里，他把钱浪费在食物和女人上，过了一会儿不得不忍受饥饿，流浪街头。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Self-Portrait with Saskia-in-the-Guise-of-the-Prodigal-Son.png" alt="Self-Portrait with Saskia in the Guise of the Prodigal Son" loading="lazy" decoding="async">
+
 这幅画结合了许多绘画对象，强调了艺术家的欢乐狂热：伦勃朗穿着高贵的衣服，戴着华丽的羽毛帽子，高兴地用举起的啤酒杯向接受者敬酒。他用左手风骚地撩起萨斯基亚的裙子，萨斯基亚从后面描绘，并将她的目光引向观众。背景是孔雀公鸡，高贵的面料和场景的金色支持着傲慢、性感的描绘。
 
 伦勃朗做这幅画，有些学者猜测是否是伦勃朗对自己的警示，把自己画作是浪子，来劝勉自己不要挥霍无度。的确，在30岁前，伦勃朗的生活都顺风顺水，这幅画的背后也可能包含了他对如此顺利生活的真实感的质疑，抑或是他对未来的担忧。
@@ -129,6 +136,7 @@
 
 伦勃朗这幅画采用了三角构图，同样是描绘了耶稣下十字架将要被装进裹尸布中，远处的城堡，暗示故事发生在耶路撒冷。与伦勃朗不同的是，整个画面以暗色为色调，一束光从画面上方打在基督身上，他并没有刻画出基督钉在十字架上的痕迹，而是把尸体刻画得普通而富有真实化，一侧的手臂从十字架上送下，仿佛有不可承受之重，更加真实感。对比鲁本斯和伦勃朗，两幅画都是这一主题的佼佼者，不过伦勃朗打破了传统，将耶稣描绘的更加真实化，平凡化，这也体现了伦勃朗对历史画作独特的风格。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Descent-etching.png" alt="Etching Version for Descent" loading="lazy" decoding="async">
+
 在当时的荷兰，鲁本斯常常把油画蚀刻成版画来流传，伦勃朗随后也学习到了版画相关技巧，他开始追逐鲁本斯，也将自己的油画蚀刻成版画，流传出来。在版画上把一个人改成了自己的脸，既是版权的象征，也有身临其境的在场感，这一点在同为基督受难的作品《上十字架》上体现的更为明显。值得注意的是，油画与蚀刻画是左右对称的，原因是蚀刻术与印章原理相同，艺术家需要对着作品在刻板上蚀刻，最后再印到画板。
 
 ##### Passion of Christ: The Raising of the Cross
@@ -173,6 +181,7 @@
 
 ##### John the Baptist Preaching
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/John-the-Baptist-Preaching.png" alt="John the Baptist Preaching" loading="lazy" decoding="async">
+
 这幅画显示了施洗者约翰在旷野向“出来受洗的众人”讲道「路加福音3:3-18」，其中有富人和穷人，有税吏和士兵。伦勃朗的这幅画是文艺复兴时期艺术的一个流行主题。
 
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/St-John-the-Baptist-Preaching.png" alt="St. John the Baptist Preaching" style="zoom:33%;" />
@@ -187,6 +196,7 @@
 
 《戴安娜与仙女沐浴》展示了奥维德的《变形记》中的两集，在这两集里，都有人因为性侵犯而受到女神戴安娜的惩罚。在画面左边，猎人阿克托翁在无意间因为看到女神裸体而受到惩罚变成麋鹿最后被他的猎犬咬死。在画面右边，戴安娜的其他仙女正在撕下卡利斯托的衣服，以揭示她是如何违背了她的贞洁誓言，她怀了朱庇特的孩子，为此，戴安娜将她驱逐出宫廷。可以说是第一次，有艺术家将两个故事画在同一幅作品上。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Diana-Bathing.png" alt="Diana Bathing, with the Stories of Actaeon and Callisto" loading="lazy" decoding="async">
+
 我们可以看到带着月牙形头冠的就是月神狄安娜，她盯着猎人阿克泰翁，此时猎人的头上已经长出了鹿角，暗示着他已经中了狄安娜的诅咒。在画面右边，卡利斯托的衣服被掀起来露出怀孕的肚子，扭打在一起。
 
 伦勃朗又一次把把正剧改成了闹剧，打闹，看戏，动物的交配，各种闹剧元素被伦勃朗加上。故事的主题都是讲述了人被无法掌握的欲望左右，猎人和卡利斯托都是在毫无防备的悲剧，将禁忌的欲望和在一起，在闹剧中写悲情，更令人感伤沉思。
@@ -200,6 +210,7 @@
 > 
 > ——奥维德《变形记》II:833-875
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Abduction-of-Europa.png" alt="Abduction of Europa" loading="lazy" decoding="async">
+
 《劫走欧罗巴》也是伦勃朗以《变形记》故事为主题的历史画作，这幅画中，宙斯刚刚把欧罗巴带离海岸，欧罗巴还注视着岸上的女伴，表情惊恐。故事发生在离荷兰相当远的腓尼基海岸，或者在当时称为“东方”。但伦勃朗从未去过那里，也没有哪个作品证明过腓尼基的海岸是什么样的。于是伦勃朗在画面的右后方画上了一个不伦不类的马车，高贵、神秘，是当时人对东方的猜测。
 
 ##### Abduction of Ganymede
@@ -213,8 +224,10 @@
 
 关于掠夺，《伊利亚特》中还有宙斯劫走伽倪墨得斯的故事。伽倪墨得斯是特洛伊国王特罗斯之子，因为其年少貌美，因此受到宙斯的喜爱，将他带到天上成为宙斯的情人并代替青春女神赫柏为诸神斟酒。在过去的艺术作品中，艺术家们都会把伽倪墨得斯的英俊潇洒表达在作品当中，还是来看著名画家鲁本斯的《劫走伽倪墨得斯》，伽倪墨得斯被画作的是英俊的美少女，深得众神的喜爱。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/RubensAbduction-of-Ganymede.png" alt="" loading="lazy" decoding="async">
+
 而在伦勃朗的画中，伽倪墨得斯成了一个小天使，甚至是一个哇哇叫的婴儿，被一只大鸟抓走。这幅画中，伦勃朗很有可能是参考了布鲁塞尔的撒尿的小孩雕塑。小天使见不得美丽，只有狼狈和挣扎。而当黑云压顶，被雄鹰掳走的瞬间，被强迫掳走的伽倪墨得斯正该如此绝望与无助，伦勃朗将故事的感性与人性凸显出来。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Abduction-of-Ganymede.png" alt="Abduction of Ganymede" loading="lazy" decoding="async">
+
 然而，有一部分学者认为这幅画还有更深的政治意味，芭芭拉 •盖滕斯「Barbara Gacghtens」在一篇未发表的文章中提出伦勒朗的《伽倪墨得斯》引用的可能是另一个关于统治者的古老神话，他们要接受“雄鹰测试”，老鹰会把他们带向高空和明媚的太阳，来检测他们的力量和勇气。伦勒朗绘制的这个婴儿，是被老鹰抓在爪子里，不情愿地被拖上了天空，还吓得哇哇大叫并且尿了出来，他的雄鹰测试很显然是失败的。婴儿的村衣被老鹰抓了起来，上边还有一条原本无法解释的缨绳，现在可以将他视为将军们在战场上佩戴的腰带，或者是王子们作为指挥官的地位象征，然而这种对比其实更像是讽刺，婴儿的恐惧明显削弱了亡所引申的意义。
 
 如果这幅画指的是荷兰年轻的王子、总督的儿子威康二世（Wiliam Il， 生于1626年），他也比这幅画中的婴儿年长许多。年轻的威康二世在新的奥兰治王朝策略中提出了提前执政的要求，1650年他突然去世，荷兰也进入了一个混乱的“无总督”时期。伦勒朗绘制的没有通过雄鹰测试的 《伽倪墨得斯》可能是在间接批评这位年轻的继承人。
@@ -223,6 +236,7 @@
 
 在《伯沙撒的盛宴》中，伦勒朗对《旧约》宗教场景的戏剧化展现达到了高潮。丰富多彩的服饰、静物元素和灯光都凸显了人物的面部表情和戏剧化的姿势。在画作的中心，一个身着华丽的锦缎长袍、头戴充满异国色彩头巾的统治者仿佛受到了惊吓，一下子把身子转了过去。在他两侧，不论是面朝着我们还是背朝着我们的人物都同样惊讶不已，其中一个拿着金色水壶正在倒酒的人物都被吓得动不了了。他们都看到了一个超自然的事情，一位圣人正在用希伯来文字写下对众人的警告，这个神圣的信息是在警告伯沙撒，因为他的亵渎，“上帝已经算好了你的国家还能存在的日子，而且你的国家很快就会灭亡了；经过考验，你不能胜任国王”。在那一晚，他的王国被米堤亚人和波斯人分隔。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Belshazzars-Feast.png" alt="" loading="lazy" decoding="async">
+
 在墙上，伦勃朗精准的把希伯来文给表示出来，根据《圣经》，这些文字只有先知达尼尔看得懂，不仅仅是因为他熟知希伯来语，而且墙上的文字刻意被竖过来写，与常规横向阅读希伯来语不同。
 
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/Menasseh-ben-Israel.png" style="zoom: 25%;" />
@@ -233,4 +247,5 @@
 
 在《旧约》的《士师记》中，参孙是在神的应许中出生，并在神的眷顾下成长。他生来就有超凡的力气，唯一的弱点就是他的头发，如果把头发剪下，他就手无缚鸡之力。参孙不尊重以色列人的律法和父母的劝戒，随自己的喜好，娶非利士女子达利拉为妻。非利士人几次想杀死参孙，可惜此人神力，能够一人扛起城门。于是非利士让参孙的妻子大利拉套出参孙神力的原因，起初参孙还有所防备，最后他抵挡不住美色的诱惑说出了自己头发的秘密。他的妻子趁他熟睡时剪掉了他的头发，参孙随后被闯入的非利士人刺瞎双眼。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/The-Blinding-of-Samson.png" alt="The Blinding of Samson" loading="lazy" decoding="async">
+
 这是一幅画啊描绘的是这位英雄人物背叛行为的高潮，我们可以看到尖刀已经刺进参孙的眼睛，后面的士兵勒住参孙，边上还有士兵用手铐拴住参孙的手臂。整个画面相当的残忍，与之对比的是参孙的妻子，她手拿参孙的头发跑去，看不出一丝的悲伤，甚至有些许的喜悦。将整个背叛的场景更富有戏剧化，对比性。

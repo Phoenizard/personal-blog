@@ -50,6 +50,7 @@ void dijkstra()
 
 在模版中，循环主体设置为1到n次，若遇到已知有不通的路径则另作处理。下图为算法实现的实例，假设从0点开始：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/d1-(1).png" alt="" loading="lazy" decoding="async">
+
 1. 标记阶段0，寻找通路 0-1，0-2，由于两个距离均小于正无穷，更新dis；寻找最小值节点1，并标记1
 2. 
 

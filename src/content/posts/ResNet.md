@@ -21,6 +21,7 @@
 
 ResNet的核心创新在于引入了**残差连接（Residual Connection）**，也称为**跳跃连接（Shortcut Connection）**。每个Residual Block的基本结构如下：
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_e25ae576.png" alt="" loading="lazy" decoding="async">
+
 ### 算法流程
 
 **数据流动过程：**
@@ -66,6 +67,7 @@ ResNet的设计动机源于一个关键观察：**更深的网络在训练时会
 - 当网络加深时，训练误差反而增加
 - 这说明深层网络很难学习到恒等映射（Identity Mapping）
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/notion_96d5aba7.png" alt="" loading="lazy" decoding="async">
+
 ### 残差学习的数学原理
 
 假设我们希望某几层堆叠学习到的理想映射为 $H(x)$。

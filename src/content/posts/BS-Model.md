@@ -121,8 +121,10 @@ $$
 
 我们通过上述方法对AMD公司的期权价格进行分析，我们提取了2018年AMD公司6月7月的期权价格数据。我们将其分割为两个部分，对应$\tau = 0.0958$和$\tau = 0.08493$。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MixBS_Train_AMD.png" alt="" loading="lazy" decoding="async">
+
 此图为训练集的期权价格分布，我们可以看到，期权价格分布在不同的执行价上有不同的分布。
 <img src="https://phoenizard-picgo.oss-cn-hangzhou.aliyuncs.com/img/MixBS_Test_AMD.png" alt="" loading="lazy" decoding="async">
+
 此图为测试集的期权价格分布，我们可以看到拟合较好。
 
 ### Greeks分析
