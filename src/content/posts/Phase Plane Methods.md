@@ -1,9 +1,12 @@
 ---
 "title": "Phase Plane Method"
-"description": "Motivation 本文讲述的相平面法[Phase Plane
-  Methods]主要围绕对分析二元微分方程组和一元二次微分方程的向量场，在介绍之前，先引入一个二元微分方程组，The Competitive Lotka
-  Volterra Equations： \\frac{dx}{d\\overline"
+"description": "本文主要讲解了相平面法在分析二元微分方程组和一元二次微分方程的应用。首先，我们引入了相平面法的基本思想，包括Integral
+  Path和Phase
+  Portrait的概念。然后，我们介绍了如何寻找和分析平衡点，包括其特征值和特征向量的计算。接下来，我们使用相平面法对Competitive Lotka
+  Volterra Equations进行了实例分析，详细展示了如何通过求解Jacobian
+  matrix和平衡点，绘制相平面。最后，我们还探讨了二阶ODE的特性和如何寻找极限环。整个文章以理论和实践相结合的方式，使读者能更好地理解相平面法的应用。"
 "publishedAt": "2024-05-08 20:40:13"
+"updatedAt": "2024-05-09 10:17:21"
 "categories":
   - "学习笔记"
 "tags":

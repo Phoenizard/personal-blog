@@ -1,5 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PagePanel from '../../components/PagePanel.astro';
 ---
-<BaseLayout title="联系方式" noindex={true}><section class="panel page-panel redirect"><p class="eyebrow">Moved</p><h1 class="page-title">联系方式已移至 About</h1><p class="lead">即将带你前往新的位置。</p><a class="button" href="/about/#contact">立即前往 →</a></section><meta http-equiv="refresh" content="0;url=/about/#contact" /></BaseLayout>
-<style>.button{display:inline-block;margin-top:1rem;padding:.65rem 1rem;border-radius:999px;background:var(--accent);color:white;text-decoration:none}</style>
+
+<BaseLayout title="联系方式" noindex={true}>
+  <PagePanel title="联系方式"><p style="text-align:center">联系方式已移至 <a href="/about/#contact">关于页面</a>。</p></PagePanel>
+  <meta http-equiv="refresh" content="0;url=/about/#contact" />
+</BaseLayout>

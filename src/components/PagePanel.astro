@@ -1,0 +1,10 @@
+---
+interface Props { title: string; }
+const { title } = Astro.props;
+---
+<div class="content page posts-expand">
+  <div class="post-block">
+    <header class="post-header"><h1 class="post-title">{title}</h1><div class="post-meta"></div></header>
+    <div class="post-body"><slot /></div>
+  </div>
+</div>

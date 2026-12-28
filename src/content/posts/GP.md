@@ -1,8 +1,7 @@
 ---
 "title": "Introduction to GP Regression"
-"description": "Definition of Gaussian Process A Gaussian Process (GP) is a
-  collection of random variables, any finite number of which have a joint
-  Gaussian distribut"
+"description": "This note gives a simple and mathametical based overview of
+  Gaussian Process Regression (GPR)."
 "publishedAt": "2025-06-17 11:04:42"
 "categories":
   - "学习笔记"
@@ -132,7 +131,8 @@ C^\top & B
 \begin{bmatrix}
 \delta \mathbf{a} \\
 \delta \mathbf{b}
-\end{bmatrix}$$
+\end{bmatrix}
+$$
 
 and complete the square：
 

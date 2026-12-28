@@ -1,0 +1,15 @@
+---
+import type { Post } from '../lib/site';
+import { formatDate, formatSymbols, readingMinutes, symbolCount, termHref } from '../lib/site';
+interface Props { post: Post; }
+const { post } = Astro.props;
+const { publishedAt, updatedAt, categories } = post.data;
+const symbols = symbolCount(post);
+const showUpdated = updatedAt && formatDate(updatedAt) !== formatDate(publishedAt);
+---
+<span class="post-meta-item"><span class="post-meta-item-icon"><i class="far fa-calendar"></i></span> <span class="post-meta-item-text">发表于</span> <time title={`创建时间：${publishedAt}`} datetime={`${publishedAt.replace(' ', 'T')}+08:00`}>{formatDate(publishedAt)}</time></span>
+{showUpdated && <span class="post-meta-item"><span class="post-meta-item-icon"><i class="far fa-calendar-check"></i></span> <span class="post-meta-item-text">更新于</span> <time title={`修改时间：${updatedAt}`} datetime={`${updatedAt.replace(' ', 'T')}+08:00`}>{formatDate(updatedAt)}</time></span>}
+{categories.length > 0 && <span class="post-meta-item"><span class="post-meta-item-icon"><i class="far fa-folder"></i></span> <span class="post-meta-item-text">分类于</span> {categories.map((category, index) => <Fragment>{index > 0 && '，'}<a href={termHref('categories', category)}>{category}</a></Fragment>)}</span>}
+<br />
+<span class="post-meta-item" title="本文字数"><span class="post-meta-item-icon"><i class="far fa-file-word"></i></span> <span class="post-meta-item-text">本文字数：</span> <span>{formatSymbols(symbols)}</span></span>
+<span class="post-meta-item" title="阅读时长"><span class="post-meta-item-icon"><i class="far fa-clock"></i></span> <span class="post-meta-item-text">阅读时长 &asymp;</span> <span>{readingMinutes(symbols)} 分钟</span></span>

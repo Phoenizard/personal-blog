@@ -1,9 +1,8 @@
 ---
 "title": "基于BS模型条件下的期权价格改变策略"
-"description": "BS模型基本假设 研究的背景为风险中性、无套利的欧市市场，因此我们有： C(X, S t, r {t,\\tau},
-  \\tau) = e^{ r {t,\\tau}, \\tau} \\int 0^{\\infty} \\psi(S T, X)f(S T)dS T 其中，
-  \\tau = T t 为当前时间和交易"
+"description": "本文基于BS模型假设，通过构造混合随机分布的方法，对期权价格进行拟合，进一步分析期权价格。"
 "publishedAt": "2025-01-21 16:31:19"
+"updatedAt": "2025-01-22 19:31:07"
 "categories":
   - "学习笔记"
 "tags":

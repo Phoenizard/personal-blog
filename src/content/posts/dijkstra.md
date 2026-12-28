@@ -1,9 +1,8 @@
 ---
 "title": "数据结构与算法：最短路径问题（1）"
-"description": "题目描述 摘自UNNC Programming and Algorithms (COMP1038) Coursework 2：
-  You are required to write a program that will produce the optimal route and
-  cost C of "
+"description": "对于图论中有向图最短路径问题的求解方法，本文讲介绍Dijkstra算法。"
 "publishedAt": "2023-12-14 23:56:58"
+"updatedAt": "2023-12-25 23:55:23"
 "categories":
   - "学习笔记"
 "tags":

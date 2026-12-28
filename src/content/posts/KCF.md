@@ -1,8 +1,6 @@
 ---
 "title": "OpenCV实现物体追踪"
-"description": "OpenCV实现物体追踪 项目简介
-  通过Opencv内置函数实现物体追踪，并且部署在ROS中，实现摄像头读取。本文不涉及追踪算法的具体原理，而是针对RM中装甲板识别做出具体的实践部署。
-  具体项目已经部署在GitHUb：https://github.com/Phoenizard/Track Image"
+"description": "通过Opencv内置函数实现物体追踪，并且部署在ROS中，实现摄像头读取。"
 "publishedAt": "2023-01-20 12:20:24"
 "categories":
   - "学习笔记"

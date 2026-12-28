@@ -1,9 +1,11 @@
 ---
 "title": "Synergistic Information Distillation for Machine Learning"
-"description": "Synergistic Information Distillation (SID) 该算法通过 协同信息蒸馏
-  实现完全无反向传播的模块化训练，核心思想是将深度网络分解为多个独立优化的模块，每个模块通过局部目标函数逐步精炼”信念分布”。 网络架构 整体结构 变量说明
-  ： x : 输入数据（如图像） "
+"description": "本文介绍了Synergistic Information
+  Distillation（SID）算法，这是一种无需反向传播的模块化训练方法。该方法将深度网络分解为多个独立优化的模块，每个模块通过局部目标函数逐步精炼“\
+  信念分布”。文章详细描述了网络架构和训练流程，包括两个阶段：第一阶段生成固定“教师信念”作为监督信号，第二阶段并行更新各模块参数，共享特征累积所有模块梯度\
+  。SID通过协同信息蒸馏实现高效、模块化的模型训练，为机器学习提供了一种新的思路。"
 "publishedAt": "2026-01-25 21:57:03"
+"updatedAt": "2026-01-26 05:57:05"
 "categories":
   - "学习笔记"
 "tags":

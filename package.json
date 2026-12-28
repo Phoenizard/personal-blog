@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist && node scripts/validate-content.mjs",
+    "build": "astro build && node scripts/validate-content.mjs",
     "check": "astro check && npm run validate:content",
     "validate:content": "node scripts/validate-content.mjs --content-only",
     "migrate": "node scripts/migrate-hexo.mjs",
@@ -15,6 +15,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "^0.4.1",
     "@astrojs/mdx": "^8.0.1",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.4",
@@ -27,7 +28,6 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "pagefind": "^1.5.2",
     "typescript": "^6.0.3"
   }
 }

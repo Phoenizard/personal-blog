@@ -17,17 +17,21 @@ function splitFrontmatter(source) {
   try {
     return { data: YAML.parse(frontmatter) ?? {}, body: match[2] };
   } catch {
-    // One legacy post contains a multiline double-quoted description that Hexo
-    // accepted but strict YAML correctly rejects. The generated description is
-    // rebuilt from the article body below, so it is safe to discard this field.
-    frontmatter = frontmatter.replace(/^description:\s*"[\s\S]*?"\s*$/m, 'description: ""');
-    return { data: YAML.parse(frontmatter) ?? {}, body: match[2] };
+    // Some legacy posts contain multiline double-quoted descriptions that Hexo
+    // accepted but strict YAML rejects, so read that field by hand.
+    let description = '';
+    frontmatter = frontmatter.replace(/^description:\s*"([\s\S]*?)"\s*$/m, (_, text) => { description = text; return ''; });
+    return { data: { ...YAML.parse(frontmatter), description }, body: match[2] };
   }
 }
 
 function values(value) {
   if (value == null) return [];
   return (Array.isArray(value) ? value : [value]).map(String).filter(Boolean);
+}
+
+function authoredDescription(value) {
+  return String(value ?? '').split(/\s*<br>\s*/).map((line) => line.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
 }
 
 function plainDescription(body) {
@@ -100,7 +104,7 @@ for (const filename of postFiles) {
     : String(data.date);
   const frontmatter = {
     title: String(data.title ?? slug),
-    description: plainDescription(body),
+    description: authoredDescription(data.description) || plainDescription(body),
     publishedAt,
     categories: values(data.categories),
     tags: values(data.tags),

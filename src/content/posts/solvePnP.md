@@ -1,9 +1,9 @@
 ---
 "title": "浅谈PnP的算法原理与实践"
-"description": "PnP问题概述 PnP (Perspective n Point) 是求解3D到2D点对运动的方法，目的是
-  求解相机坐标系相对世界坐标系的位姿 。已知n个3D点的坐标 (相对世界坐标系)
-  以及这些点的像素坐标时，如何估计相机的位姿(即求解世界坐标系到相机坐标系的旋转矩阵 R 和平移向量 t ) 定义"
+"description": "Perspective-n-Point(PnP)用于求解摄像机在世界坐标系中的位姿，本文将介绍直接线性转换DTL( Direct
+  Linear Transform )方法，以及如何在opencv中实现坐标解算"
 "publishedAt": "2023-01-14 12:43:19"
+"updatedAt": "2023-01-19 15:01:24"
 "categories":
   - "学习笔记"
 "tags":

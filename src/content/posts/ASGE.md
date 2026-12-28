@@ -1,9 +1,11 @@
 ---
 "title": "Adaptive Spatial Goodness Encoding in Machine Learning"
-"description": "Adaptive Spatial Goodness Encoding
-  该算法结构模仿VGG的Block思想，提出了带有Adaptive Spatial Goodness Encoding的Block模块： Block
-  Structure 输入X i为多通道矩阵数据(H, W, c) Convolut"
+"description": "本文介绍了一种基于VGG结构的改进算法——Adaptive Spatial Goodness
+  Encoding（ASGE），通过引入自适应空间良好性编码模块，提升模型对特征的识别与表达能力。该模块结合卷积、ReLU、RMS池化和层归一化，实现对输入\
+  数据的高效处理，并通过自适应划分空间块的方式，计算每个区域的激活强度，以评估其特征显著性。随后，利用这些评估值进行局部参数更新，增强模型的适应性与性能。文\
+  章还探讨了在训练分类任务中的应用策略，展示了该方法在提升模型准确性和泛化能力方面的潜力，为深度学习模型的设计提供了新的思路。"
 "publishedAt": "2026-01-25 21:55:43"
+"updatedAt": "2026-01-26 05:55:45"
 "categories":
   - "学习笔记"
 "tags":

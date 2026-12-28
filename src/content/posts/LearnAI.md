@@ -1,9 +1,8 @@
 ---
 "title": "LearnAI"
-"description": "Chapter 1 引言 是时候系统学习一下人工智能了,希望什么时候可以补充一下引言吧 设备环境：Linux
-  Ubuntu20.04 编译环境：miniconda Chapter 2 预备知识 2.1 数据处理 2.1.1 创建张量 此处为torch,
-  虽然包叫pytorch tensor([ 0,"
+"description": "学习人工智能，机器学习，教程：跟李沐学AI；教材链接：https://zh-v2.d2l.ai"
 "publishedAt": "2023-01-19 14:50:26"
+"updatedAt": "2023-01-21 17:07:09"
 "categories":
   - "学习笔记"
 "tags":

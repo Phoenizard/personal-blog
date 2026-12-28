@@ -1,8 +1,8 @@
 ---
 "title": "Tensorboard 部署测试"
-"description": "Tensorboard in Pytorch Introduction
-  Tensorboard是一个用于机器学习实验的可视化工具包。TensorBoard允许跟踪和可视化指标，如损失和准确性，可视化模型图，查看直方图，显示图像\
-  等，本文介绍pytorch架构下使用Tensor Board。核心原理是使"
+"description": "Tensorboard是一个用于机器学习实验的可视化工具包。TensorBoard允许跟踪和可视化指标，如损失和准确性，可视化\
+  模型图，查看直方图，显示图像等，本文介绍pytorch架构下使用Tensor
+  Board。核心原理是使用SummaryWriter()记录需要的数据（类似于Wandb的实例）并且在本地localhost进行可视化。"
 "publishedAt": "2024-07-25 11:15:17"
 "categories":
   - "学习笔记"

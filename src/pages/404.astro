@@ -1,4 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PagePanel from '../components/PagePanel.astro';
 ---
-<BaseLayout title="页面未找到" noindex={true}><section class="panel page-panel"><p class="eyebrow">404 · Lost in spacetime</p><h1 class="page-title">这里没有世界线。</h1><p class="lead">页面可能搬家了，或者这个链接从一开始就不存在。</p><p><a href="/">← 返回首页</a>　<a href="/search/">搜索文章</a></p></section></BaseLayout>
+
+<BaseLayout title="页面未找到" noindex={true}>
+  <PagePanel title="404">
+    <p style="text-align:center">这里没有世界线。</p>
+    <div class="post-button"><a class="btn" href="/">返回首页</a></div>
+  </PagePanel>
+</BaseLayout>

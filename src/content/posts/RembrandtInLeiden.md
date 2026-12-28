@@ -1,8 +1,6 @@
 ---
 "title": "伦勃朗与维米尔系列：Rembrandt In Leiden"
-"description": "Introduction The interaction of Perception and Expression Basic
-  Concept 视觉艺术大致分为五类： Narrative 叙事 Portraitare 肖像 Genre 风俗 Still Life 静物
-  Landscape 风景 其中"
+"description": "北京大学暑期课程《伦勃朗与维米尔》听课笔记其一；引入伦勃朗所处的荷兰黄金时代；讲述伦勃朗在莱顿的早期生平以及艺术作品"
 "publishedAt": "2023-07-08 18:12:20"
 "categories":
   - "学习笔记"

@@ -1,7 +1,11 @@
 ---
 import '../styles/global.css';
-import ProfileSidebar from '../components/ProfileSidebar.astro';
+import type { MarkdownHeading } from 'astro';
+import SearchPopup from '../components/SearchPopup.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteSidebar from '../components/SiteSidebar.astro';
+import { getTerms, getVisiblePosts } from '../lib/content';
 import { SITE } from '../lib/site';
 
 interface Props {
@@ -11,6 +15,7 @@ interface Props {
   image?: string;
   noindex?: boolean;
   math?: boolean;
+  headings?: MarkdownHeading[];
 }
 
 const {
@@ -20,8 +25,15 @@ const {
   image = '/images/social-card.webp',
   noindex = false,
   math = false,
+  headings = [],
 } = Astro.props;
+const counts = {
+  posts: (await getVisiblePosts()).length,
+  categories: (await getTerms('categories')).length,
+  tags: (await getTerms('tags')).length,
+};
 const pageTitle = title ? `${title} · ${SITE.title}` : SITE.title;
+const metaDescription = description.replace(/\s+/g, ' ');
 const canonical = new URL(canonicalPath, SITE.url);
 const socialImage = new URL(image, SITE.url);
 ---
@@ -32,15 +44,19 @@ const socialImage = new URL(image, SITE.url);
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#222" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png" />
+    <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css" />
     <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={socialImage} />
     <meta name="twitter:card" content="summary" />
@@ -53,6 +69,7 @@ const socialImage = new URL(image, SITE.url);
             inlineMath: [['$', '$'], ['\\(', '\\)']],
             displayMath: [['$$', '$$'], ['\\[', '\\]']],
             packages: { '[+]': ['mhchem'] },
+            tags: 'ams',
           },
           options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
         };
@@ -62,13 +79,17 @@ const socialImage = new URL(image, SITE.url);
   </head>
   <body>
     <a class="skip-link" href="#content">跳到正文</a>
-    <div class="shell">
-      <div class="layout">
-        <ProfileSidebar />
-        <main id="content" class="main"><slot /></main>
-      </div>
+    <div class="container">
+      <SiteHeader counts={counts} />
+      <main class="main">
+        <div class="main-inner">
+          <div class="content-wrap" id="content"><slot /></div>
+          <SiteSidebar counts={counts} headings={headings} />
+        </div>
+      </main>
       <SiteFooter />
     </div>
+    <SearchPopup />
     <dialog class="image-viewer" id="image-viewer" aria-label="图片查看器">
       <button class="image-viewer-close" type="button" aria-label="关闭图片查看器">×</button>
       <figure>
@@ -89,7 +110,7 @@ const socialImage = new URL(image, SITE.url);
         viewerCaption.hidden = !image.alt;
         viewer.showModal();
       };
-      document.querySelectorAll<HTMLImageElement>('.prose img').forEach((image) => {
+      document.querySelectorAll<HTMLImageElement>('.post-body img').forEach((image) => {
         if (image.closest('a')) return;
         image.classList.add('zoomable');
         image.tabIndex = 0;
@@ -105,7 +126,34 @@ const socialImage = new URL(image, SITE.url);
       });
       closeViewer?.addEventListener('click', () => viewer?.close());
       viewer?.addEventListener('click', (event) => {
-        if (event.target === viewer) viewer.close();
+        if (event.target !== viewerImage) viewer.close();
+      });
+
+      document.querySelectorAll<HTMLTableElement>('.post-body table').forEach((table) => {
+        const box = document.createElement('div');
+        box.className = 'table-container';
+        table.replaceWith(box);
+        box.append(table);
+      });
+
+      document.querySelectorAll<HTMLPreElement>('.post-body pre').forEach((pre) => {
+        const box = document.createElement('div');
+        box.className = 'highlight-container';
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'copy-btn';
+        button.textContent = '复制';
+        button.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(pre.textContent ?? '');
+            button.textContent = '复制成功';
+          } catch {
+            button.textContent = '复制失败';
+          }
+          setTimeout(() => { button.textContent = '复制'; }, 1500);
+        });
+        pre.replaceWith(box);
+        box.append(pre, button);
       });
     </script>
   </body>

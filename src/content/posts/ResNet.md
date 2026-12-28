@@ -1,9 +1,12 @@
 ---
 "title": "Introduction to ResNet"
-"description": "算法部署 Residual Block 结构 ResNet的核心创新在于引入了 残差连接（Residual
-  Connection） ，也称为 跳跃连接（Shortcut Connection） 。每个Residual Block的基本结构如下： 算法流程
-  数据流动过程： 1. 输入阶段 ：特征图 x"
+"description": "ResNet是一种革命性的深度神经网络架构，其核心创新在于引入了残差连接（Residual
+  Connection），也称为跳跃连接（Shortcut Connection）。通过在每个Residual
+  Block中将输入直接传递到后续层，ResNet有效解决了深层网络训练时的退化问题，使网络能够更稳定地学习到恒等映射。文章详细介绍了ResNet的结构、数\
+  据流动过程以及实现细节，包括维度匹配策略、下采样处理和批归一化位置等关键设计。无论你是深度学习的初学者还是进阶者，了解ResNet的原理和应用都将为你打开\
+  通往更高效、更深层次模型的大门。"
 "publishedAt": "2026-01-25 21:49:19"
+"updatedAt": "2026-01-26 05:49:22"
 "categories":
   - "学习笔记"
 "tags":

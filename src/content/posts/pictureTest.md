@@ -1,9 +1,12 @@
 ---
 "title": "pictureTest"
-"description": "先扔张成果图 方案设计 相对路径
-  在想插入图片的时候，我一开始是非常不愿意使用图床等一系列第三方仓库的，首先想到的就是用相对路径。 网上最常用的解决方案就是将 config.yml
-  文件中的post asset folder 选项设为 true 来打开，然后利用随文章创建一同创建的同名文件夹插入图片"
+"description": "记录一下图片导入的过程，技巧，心得
+
+  附上了GitHub与阿里云配置的教程
+
+  PicGo推荐"
 "publishedAt": "2022-08-25 21:39:35"
+"updatedAt": "2023-01-19 15:23:18"
 "categories":
   - "测试文件"
 "tags":

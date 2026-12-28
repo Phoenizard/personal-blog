@@ -22,21 +22,28 @@ export function visiblePosts(posts: Post[]) {
   return sortPosts(posts.filter((post) => !post.data.hidden));
 }
 
+/** Dates are stored as Asia/Shanghai wall-clock time, so the date part is already correct. */
 export function formatDate(value: string) {
-  return new Intl.DateTimeFormat('zh-CN', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(new Date(`${value.replace(' ', 'T')}+08:00`));
+  return value.slice(0, 10);
 }
 
 export function termHref(kind: 'categories' | 'tags', term: string) {
   return `/${kind}/${encodeURIComponent(term)}/`;
 }
 
-export function readingMinutes(body = '') {
-  const cjk = (body.match(/[\u3400-\u9fff]/g) ?? []).length;
-  const words = (body.replace(/[\u3400-\u9fff]/g, ' ').match(/[A-Za-z0-9_]+/g) ?? []).length;
-  return Math.max(1, Math.ceil(cjk / 450 + words / 220));
+/** Number of visible, non-whitespace characters in the rendered article. */
+export function symbolCount(post: Post) {
+  const html = post.rendered?.html ?? post.body ?? '';
+  return html.replace(/<[^>]*>/g, '').replace(/&(?:#\w+|\w+);/g, '_').replace(/\s+/g, '').length;
+}
+
+export function formatSymbols(count: number) {
+  if (count < 1000) return String(count);
+  const thousands = count / 1000;
+  return `${thousands < 10 ? Number(thousands.toFixed(1)) : Math.round(thousands)}k`;
+}
+
+/** Same rate as the original blog: 4 characters per word, 275 words per minute. */
+export function readingMinutes(count: number) {
+  return Math.max(1, Math.round(count / (4 * 275)));
 }

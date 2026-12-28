@@ -1,8 +1,7 @@
 ---
 "title": "OpenClaw Claude Code 插件开发笔记"
-"description": "项目地址：GitHub 一、为什么要做这个插件 通过 Slack（或其他消息渠道）远程控制本机的 Claude Code，实现：
-  在手机上给 bot 发消息就能分析代码、执行任务 不需要坐在电脑前打开终端 AI 助手（OpenClaw Agent）可以调用 Claude Code
-  来完成复杂的编码工"
+"description": "本文记录了 OpenClaw Claude Code 插件的设计与开发过程。该插件实现了通过 Slack 等消息渠道远程调用
+  Claude Code CLI，包含三种模式：只读分析、执行任务、多 Agent 协作，并采用白名单目录等安全机制。"
 "publishedAt": "2026-02-26 02:16:11"
 "categories":
   - "开发笔记"

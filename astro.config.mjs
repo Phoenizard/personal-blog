@@ -1,7 +1,10 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { satteri } from '@astrojs/markdown-satteri';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
+import { tomorrow } from './src/lib/code-theme.mjs';
+import { mathDelimiters } from './src/lib/math-delimiters.mjs';
 
 const excludedSitemapUrls = new Set([
   'https://www.phzd39jk.online/2022/08/23/hello-world/',
@@ -30,9 +33,9 @@ export default defineConfig({
     }),
   ],
   markdown: {
+    processor: satteri({ features: { math: true }, mdastPlugins: [mathDelimiters] }),
     shikiConfig: {
-      theme: 'github-light',
-      wrap: true,
+      theme: tomorrow,
     },
   },
 });

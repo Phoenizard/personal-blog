@@ -2,16 +2,50 @@
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { formatDate, readingMinutes, termHref } from '../lib/site';
-export const getStaticPaths = (async () => (await getCollection('posts')).map((post) => ({params: { legacy: post.data.legacyPath.replace(/^\//, '').replace(/\/$/, '') }, props: { post }}))) satisfies GetStaticPaths;
-const { post } = Astro.props;
+import PostMeta from '../components/PostMeta.astro';
+import { termHref, visiblePosts } from '../lib/site';
+
+export const getStaticPaths = (async () => {
+  const posts = await getCollection('posts');
+  const order = visiblePosts(posts).map((post) => post.id);
+  const link = (id?: string) => {
+    const data = posts.find((post) => post.id === id)?.data;
+    return data && { href: data.legacyPath, title: data.title };
+  };
+  return posts.map((post) => {
+    const index = order.indexOf(post.id);
+    return {
+      params: { legacy: post.data.legacyPath.replace(/^\//, '').replace(/\/$/, '') },
+      props: { post, older: index < 0 ? undefined : link(order[index + 1]), newer: index < 0 ? undefined : link(order[index - 1]) },
+    };
+  });
+}) satisfies GetStaticPaths;
+
+const { post, older, newer } = Astro.props;
+const { title, description, tags, hidden, legacyPath, math } = post.data;
 const { Content, headings } = await render(post);
 ---
-<BaseLayout title={post.data.title} description={post.data.description || post.data.title} canonicalPath={post.data.legacyPath} noindex={post.data.hidden} math={post.data.math}>
-  <article class="panel page-panel article" data-pagefind-body={!post.data.hidden ? true : undefined} data-pagefind-ignore={post.data.hidden ? 'all' : undefined}>
-    <header class="article-head"><p class="eyebrow">{post.data.categories[0] ?? 'Article'}</p><h1 class="page-title" data-pagefind-meta="title">{post.data.title}</h1><p class="meta">发布于 {formatDate(post.data.publishedAt)} · {readingMinutes(post.body)} 分钟阅读</p>{post.data.hidden && <p class="private-note">这是一篇保留旧网址的历史测试内容，不会出现在站点列表和搜索中。</p>}<div class="chips">{post.data.categories.map((category: string) => <a class="chip" href={termHref('categories', category)}>{category}</a>)}{post.data.tags.map((tag: string) => <a class="chip tag" href={termHref('tags', tag)}>#{tag}</a>)}</div></header>
-    {headings.length > 2 && <details class="toc"><summary>文章目录</summary><ol>{headings.filter((h) => h.depth <= 3).map((heading) => <li class={`depth-${heading.depth}`}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol></details>}
-    <div class="prose"><Content /></div>
-  </article>
+
+<BaseLayout title={title} description={description || title} canonicalPath={legacyPath} noindex={hidden} math={math} headings={headings}>
+  <div class="content post posts-expand">
+    <article class="post-block">
+      <header class="post-header">
+        <h1 class="post-title">{title}</h1>
+        <div class="post-meta">
+          <PostMeta post={post} />
+          {description && <div class="post-description">{description}</div>}
+        </div>
+      </header>
+      <div class="post-body"><Content /></div>
+      <footer class="post-footer">
+        {tags.length > 0 && <div class="post-tags">{tags.map((tag) => <a href={termHref('tags', tag)} rel="tag"># {tag}</a>)}</div>}
+        {(older || newer) && (
+          <nav class="post-nav" aria-label="相邻文章">
+            <div class="post-nav-item">{older && <a href={older.href} rel="prev"><i class="fa fa-chevron-left"></i> {older.title}</a>}</div>
+            <div class="post-nav-item">{newer && <a href={newer.href} rel="next">{newer.title} <i class="fa fa-chevron-right"></i></a>}</div>
+          </nav>
+        )}
+      </footer>
+    </article>
+  </div>
 </BaseLayout>
-<style>.article-head{padding-bottom:1.7rem;margin-bottom:2rem;border-bottom:1px solid var(--line)}.article-head .page-title{max-width:820px;font-size:clamp(2rem,5vw,3.45rem)}.article-head .chips{margin-top:1rem}.tag{background:#f1eee7;color:#6c5c48}.private-note{padding:.65rem .8rem;border-radius:10px;background:#fff2d9;color:#765522;font-size:.85rem}.toc{margin:0 0 2rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:14px;color:var(--muted)}.toc summary{cursor:pointer;color:var(--ink);font-weight:650}.toc ol{margin-bottom:.2rem;padding-left:1.35rem}.toc a{color:var(--muted);text-decoration:none}.toc .depth-3{margin-left:1rem;font-size:.9em}</style>

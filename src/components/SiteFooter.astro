@@ -1,9 +1,28 @@
-<footer>
-  <span>© {new Date().getFullYear()} Phoenizard</span>
-  <span aria-hidden="true">·</span>
-  <span>Built with Astro, written with curiosity.</span>
+---
+import { getVisiblePosts } from '../lib/content';
+import { SITE, formatSymbols, symbolCount } from '../lib/site';
+const total = (await getVisiblePosts()).reduce((sum, post) => sum + symbolCount(post), 0);
+const minutes = Math.round(total / (4 * 275));
+---
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="copyright">&copy; {new Date().getFullYear()} <span class="with-love"><i class="fa fa-heart"></i></span> {SITE.author}
+      <span class="post-meta-divider">|</span> <span class="post-meta-item-icon"><i class="fa fa-chart-area"></i></span> <span title="站点总字数">{formatSymbols(total)}</span>
+      <span class="post-meta-divider">|</span> <span class="post-meta-item-icon"><i class="fa fa-coffee"></i></span> <span title="站点阅读时长">{Math.floor(minutes / 60)}:{String(minutes % 60).padStart(2, '0')}</span>
+    </div>
+    <div class="powered-by">由 <a href="https://astro.build/" rel="noopener" target="_blank">Astro</a> &amp; <a href="https://pisces.theme-next.org/" rel="noopener" target="_blank">NexT.Pisces</a> 强力驱动</div>
+    <div id="uptime"></div>
+  </div>
 </footer>
 
-<style>
-  footer { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin: 28px 0 0; color: var(--muted); font-size: .76rem; }
-</style>
+<script>
+  const uptime = document.querySelector('#uptime');
+  const since = new Date('2022-08-24T00:00:00+08:00').getTime();
+  const pad = (value: number) => String(value).padStart(2, '0');
+  const tick = () => {
+    const seconds = Math.floor((Date.now() - since) / 1000);
+    if (uptime) uptime.textContent = `本站已安全运行 ${Math.floor(seconds / 86400)} 天 ${pad(Math.floor(seconds / 3600) % 24)} 小时 ${pad(Math.floor(seconds / 60) % 60)} 分 ${pad(seconds % 60)} 秒`;
+  };
+  tick();
+  setInterval(tick, 1000);
+</script>

@@ -1,6 +1,6 @@
 ---
-import type { GetStaticPaths } from 'astro'; import BaseLayout from '../../layouts/BaseLayout.astro'; import PostCard from '../../components/PostCard.astro'; import { getVisiblePosts } from '../../lib/content';
+import type { GetStaticPaths } from 'astro'; import BaseLayout from '../../layouts/BaseLayout.astro'; import PostTimeline from '../../components/PostTimeline.astro'; import { getVisiblePosts } from '../../lib/content';
 export const getStaticPaths=(async()=>{const posts=await getVisiblePosts();const terms=[...new Set(posts.flatMap((p)=>p.data.tags))];return terms.map((tag)=>({params:{tag},props:{posts:posts.filter((p)=>p.data.tags.includes(tag))}}))}) satisfies GetStaticPaths;
 const {tag}=Astro.params;const {posts}=Astro.props;
 ---
-<BaseLayout title={`标签：${tag}`}><section class="panel page-panel"><p class="eyebrow">Tag</p><h1 class="page-title">#{tag}</h1><p class="lead">共 {posts.length} 篇文章</p>{posts.map((post)=><PostCard post={post}/>)}</section></BaseLayout>
+<BaseLayout title={`标签：${tag}`}><PostTimeline posts={posts} title={tag} kind="标签" /></BaseLayout>

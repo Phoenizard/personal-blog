@@ -1,0 +1,100 @@
+---
+import type { MarkdownHeading } from 'astro';
+import { SITE } from '../lib/site';
+import TocList from './TocList.astro';
+import { buildToc } from '../lib/toc';
+
+interface Props { counts: { posts: number; categories: number; tags: number }; headings?: MarkdownHeading[]; }
+const { counts, headings = [] } = Astro.props;
+const toc = buildToc(headings);
+const hasToc = headings.length > 1;
+---
+
+<aside class="sidebar" aria-label="侧边栏">
+  <div class="sidebar-inner">
+    {hasToc && (
+      <ul class="sidebar-nav" role="tablist">
+        <li class="sidebar-nav-toc sidebar-nav-active" role="tab" tabindex="0" aria-selected="true" aria-controls="sidebar-toc">文章目录</li>
+        <li class="sidebar-nav-overview" role="tab" tabindex="0" aria-selected="false" aria-controls="sidebar-overview">站点概览</li>
+      </ul>
+      <div id="sidebar-toc" class="post-toc-wrap sidebar-panel sidebar-panel-active"><div class="post-toc"><TocList nodes={toc} root /></div></div>
+    )}
+    <div id="sidebar-overview" class:list={['site-overview-wrap', 'sidebar-panel', { 'sidebar-panel-active': !hasToc }]}>
+      <div class="site-author">
+        <img class="site-author-image" src="/images/avatar.webp" width="120" height="120" alt={SITE.author} />
+        <p class="site-author-name">{SITE.author}</p>
+        <div class="site-description">{SITE.description}</div>
+      </div>
+      <nav class="site-state" aria-label="站点统计">
+        <div class="site-state-item"><a href="/archives/"><span class="site-state-item-count">{counts.posts}</span> <span class="site-state-item-name">日志</span></a></div>
+        <div class="site-state-item"><a href="/categories/"><span class="site-state-item-count">{counts.categories}</span> <span class="site-state-item-name">分类</span></a></div>
+        <div class="site-state-item"><a href="/tags/"><span class="site-state-item-count">{counts.tags}</span> <span class="site-state-item-name">标签</span></a></div>
+      </nav>
+      <div class="links-of-author">
+        <span class="links-of-author-item"><a href="https://github.com/Phoenizard" rel="me noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a></span>
+        <span class="links-of-author-item"><a href="mailto:jiangxiaoyi2004@163.com"><i class="fa fa-envelope fa-fw"></i>E-Mail</a></span>
+        <span class="links-of-author-item"><a href="https://profile-pjsekai.kirafan.cn/#/user/196266691860643843" rel="noopener" target="_blank">PJSKProfile</a></span>
+      </div>
+    </div>
+    <button class="back-to-top" type="button" aria-label="回到顶部"><i class="fa fa-arrow-up"></i> <span>0%</span></button>
+  </div>
+</aside>
+
+<script>
+  const tabs = [...document.querySelectorAll<HTMLElement>('.sidebar-nav li')];
+  const select = (tab: HTMLElement) => tabs.forEach((item) => {
+    const active = item === tab;
+    item.classList.toggle('sidebar-nav-active', active);
+    item.setAttribute('aria-selected', String(active));
+    document.getElementById(item.getAttribute('aria-controls')!)?.classList.toggle('sidebar-panel-active', active);
+  });
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(tab); }
+    });
+  });
+
+  const backToTop = document.querySelector<HTMLElement>('.back-to-top');
+  const percent = backToTop?.querySelector('span');
+  const panel = document.querySelector<HTMLElement>('.post-toc-wrap');
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.post-toc a')];
+  const targets = links.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1))));
+  let current = -1;
+  const update = () => {
+    const range = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = range > 0 ? Math.min(100, Math.round((window.scrollY / range) * 100)) : 0;
+    backToTop?.classList.toggle('back-to-top-on', progress >= 5);
+    if (percent) percent.textContent = `${progress}%`;
+
+    if (!links.length) return;
+    let index = 0;
+    targets.forEach((target, i) => { if (target && target.getBoundingClientRect().top <= 20) index = i; });
+    if (index === current) return;
+    current = index;
+    document.querySelectorAll('.post-toc .active').forEach((item) => item.classList.remove('active', 'active-current'));
+    let item = links[index].closest<HTMLElement>('.nav-item');
+    item?.classList.add('active-current');
+    while (item) {
+      item.classList.add('active');
+      item = item.parentElement?.closest<HTMLElement>('.nav-item') ?? null;
+    }
+    if (panel) {
+      const offset = links[index].getBoundingClientRect().top - panel.getBoundingClientRect().top;
+      panel.scrollTop += offset - panel.clientHeight / 2;
+    }
+  };
+  let queued = false;
+  const queue = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; update(); });
+  };
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  update();
+  backToTop?.addEventListener('click', () => window.scrollTo({
+    top: 0,
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+  }));
+</script>

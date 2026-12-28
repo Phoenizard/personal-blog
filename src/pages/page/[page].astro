@@ -1,10 +1,12 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PostCard from '../../components/PostCard.astro';
+import PostList from '../../components/PostList.astro';
 import { getVisiblePosts } from '../../lib/content';
 export const getStaticPaths = (async ({ paginate }) => paginate(await getVisiblePosts(), { pageSize: 10 }).filter((entry) => entry.props.page.currentPage > 1)) satisfies GetStaticPaths;
 const { page } = Astro.props;
 ---
-<BaseLayout title={`文章 · 第 ${page.currentPage} 页`}><section class="panel page-panel"><p class="eyebrow">Writing</p><h1 class="page-title">文章 · {page.currentPage}</h1>{page.data.map((post) => <PostCard post={post} />)}<nav class="pager" aria-label="文章分页">{page.url.prev ? <a href={page.currentPage === 2 ? '/' : page.url.prev}>← 上一页</a> : <span />}<span>{page.currentPage} / {page.lastPage}</span>{page.url.next ? <a href={page.url.next}>下一页 →</a> : <span />}</nav></section></BaseLayout>
-<style>.pager{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px}.pager a{text-decoration:none}</style>
+
+<BaseLayout title={`文章 · 第 ${page.currentPage} 页`}>
+  <PostList posts={page.data} currentPage={page.currentPage} lastPage={page.lastPage} />
+</BaseLayout>

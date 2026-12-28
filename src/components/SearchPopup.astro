@@ -1,0 +1,110 @@
+<div class="search-pop-overlay">
+  <div class="popup search-popup" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-header">
+      <span class="search-icon"><i class="fa fa-search"></i></span>
+      <div class="search-input-container"><input class="search-input" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索..." aria-label="搜索" /></div>
+      <button class="popup-btn-close" type="button" aria-label="关闭搜索"><i class="fa fa-times-circle"></i></button>
+    </div>
+    <div id="search-result" aria-live="polite"><div id="no-result"><i class="fa fa-search fa-5x"></i></div></div>
+  </div>
+</div>
+
+<script>
+  interface Entry { title: string; url: string; content: string; }
+
+  const overlay = document.querySelector<HTMLElement>('.search-pop-overlay')!;
+  const input = overlay.querySelector<HTMLInputElement>('.search-input')!;
+  const output = overlay.querySelector<HTMLElement>('#search-result')!;
+  let index: Promise<Entry[]> | undefined;
+  let opener: HTMLElement | null = null;
+
+  const loadIndex = async () => {
+    const response = await fetch('/search.json');
+    if (!response.ok) throw new Error(`search.json: HTTP ${response.status}`);
+    return response.json() as Promise<Entry[]>;
+  };
+  /** Append `text` to `parent`, wrapping every occurrence of a keyword. */
+  const highlight = (parent: HTMLElement, text: string, words: string[]) => {
+    const pattern = new RegExp(`(${words.map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'gi');
+    text.split(pattern).forEach((part, i) => {
+      if (i % 2 === 0) return parent.append(part);
+      const mark = document.createElement('mark');
+      mark.textContent = part;
+      parent.append(mark);
+    });
+  };
+  const message = (icon: string, text = '') => {
+    const box = document.createElement('div');
+    box.id = 'no-result';
+    const glyph = document.createElement('i');
+    glyph.className = `fa ${icon} fa-5x`;
+    box.style.textAlign = 'center';
+    box.append(glyph);
+    if (text) {
+      const line = document.createElement('p');
+      line.textContent = text;
+      box.append(line);
+    }
+    output.replaceChildren(box);
+  };
+  const open = () => {
+    opener = document.activeElement as HTMLElement | null;
+    overlay.classList.add('search-active');
+    document.body.style.overflow = 'hidden';
+    input.focus();
+    setTimeout(() => input.focus(), 50);
+  };
+  const close = () => {
+    overlay.classList.remove('search-active');
+    document.body.style.overflow = '';
+    opener?.focus();
+  };
+  // Plain substring matching: unlike word-based indexes it also finds Chinese names.
+  const search = async () => {
+    const query = input.value.trim().toLowerCase();
+    if (!query) return message('fa-search');
+    const words = [...new Set(query.split(/\s+/))];
+    let entries: Entry[];
+    try {
+      entries = await (index ??= loadIndex());
+    } catch (error) {
+      console.error(error);
+      index = undefined;
+      return message('fa-frown', '搜索索引加载失败，请重试');
+    }
+    if (query !== input.value.trim().toLowerCase()) return; // superseded while loading
+    const count = (text: string, word: string) => text.toLowerCase().split(word).length - 1;
+    const hits = entries
+      .filter(({ title, content }) => words.every((word) => count(title, word) + count(content, word) > 0))
+      .map((entry) => ({ entry, score: words.reduce((sum, word) => sum + 100 * count(entry.title, word) + count(entry.content, word), 0) }))
+      .sort((a, b) => b.score - a.score);
+    if (!hits.length) return message('fa-frown', `没有找到「${input.value.trim()}」相关内容`);
+    const list = document.createElement('ul');
+    list.className = 'search-result-list';
+    for (const { entry } of hits) {
+      const item = document.createElement('li');
+      const title = document.createElement('a');
+      title.className = 'search-result-title';
+      title.href = entry.url;
+      highlight(title, entry.title, words);
+      const position = Math.min(...words.map((word) => entry.content.toLowerCase().indexOf(word)).filter((at) => at >= 0));
+      const start = Number.isFinite(position) ? Math.max(0, position - 20) : 0;
+      const excerpt = document.createElement('p');
+      excerpt.className = 'search-result';
+      highlight(excerpt, `${start > 0 ? '…' : ''}${entry.content.slice(start, start + 120)}…`, words);
+      item.append(title, excerpt);
+      list.append(item);
+    }
+    output.replaceChildren(list);
+  };
+
+  document.querySelectorAll('.popup-trigger').forEach((trigger) => trigger.addEventListener('click', (event) => {
+    event.preventDefault();
+    open();
+  }));
+  overlay.querySelector('.popup-btn-close')?.addEventListener('click', close);
+  overlay.addEventListener('click', (event) => { if (event.target === overlay) close(); });
+  window.addEventListener('keydown', (event) => { if (event.key === 'Escape' && overlay.classList.contains('search-active')) close(); });
+  input.addEventListener('input', search);
+  if (location.pathname === '/search/') open();
+</script>

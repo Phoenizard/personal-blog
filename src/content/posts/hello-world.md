@@ -1,9 +1,8 @@
 ---
 "title": "Hello World"
-"description": "Welcome to Hexo! This is your very first post. Check
-  documentation for more info. If you get any problems when using Hexo, you can
-  find the answer in "
+"description": "来自Hexo的说明文档"
 "publishedAt": "2022-08-23 22:26:58"
+"updatedAt": "2023-01-19 15:20:58"
 "categories":
   - "测试文件"
 "tags": []

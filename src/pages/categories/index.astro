@@ -1,5 +1,21 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro'; import { getTerms } from '../../lib/content'; import { termHref } from '../../lib/site'; const terms=await getTerms('categories');
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PagePanel from '../../components/PagePanel.astro';
+import { getTerms } from '../../lib/content';
+import { termHref } from '../../lib/site';
+
+const terms = (await getTerms('categories')).sort((a, b) => (a.name < b.name ? -1 : 1));
 ---
-<BaseLayout title="分类"><section class="panel page-panel"><p class="eyebrow">Categories</p><h1 class="page-title">分类</h1><p class="lead">把不同方向的探索收进各自的抽屉。</p><div class="term-grid">{terms.map((term)=><a href={termHref('categories',term.name)}><strong>{term.name}</strong><span>{term.count} 篇</span></a>)}</div></section></BaseLayout>
-<style>.term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:2rem}.term-grid a{display:flex;justify-content:space-between;align-items:center;padding:1rem;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}.term-grid a:hover{border-color:var(--accent);background:var(--accent-soft)}.term-grid span{color:var(--muted);font-size:.78rem}</style>
+
+<BaseLayout title="分类">
+  <PagePanel title="分类">
+    <div class="category-all-page">
+      <div class="category-all-title">目前共计 {terms.length} 个分类</div>
+      <div class="category-all">
+        <ul class="category-list">
+          {terms.map((term) => <li class="category-list-item"><a class="category-list-link" href={termHref('categories', term.name)}>{term.name}</a><span class="category-list-count">{term.count}</span></li>)}
+        </ul>
+      </div>
+    </div>
+  </PagePanel>
+</BaseLayout>

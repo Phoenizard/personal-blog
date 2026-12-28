@@ -1,0 +1,36 @@
+---
+import type { Post } from '../lib/site';
+import PostMeta from './PostMeta.astro';
+interface Props { posts: Post[]; currentPage: number; lastPage: number; }
+const { posts, currentPage, lastPage } = Astro.props;
+const href = (page: number) => (page === 1 ? '/' : `/page/${page}/`);
+// First, last and direct neighbours of the current page; a gap becomes an ellipsis.
+const pages = Array.from({ length: lastPage }, (_, i) => i + 1).filter((page) => page === 1 || page === lastPage || Math.abs(page - currentPage) <= 1);
+---
+<div class="content index posts-expand">
+  {posts.map((post) => (
+    <article class="post-block">
+      <header class="post-header">
+        <h2 class="post-title"><a href={post.data.legacyPath} class="post-title-link">{post.data.title}</a></h2>
+        <div class="post-meta"><PostMeta post={post} /></div>
+      </header>
+      <div class="post-body">
+        <p class="post-summary">{post.data.description}</p>
+        <div class="post-button"><a class="btn" href={post.data.legacyPath} aria-label={`阅读全文：${post.data.title}`}>阅读全文 &raquo;</a></div>
+      </div>
+      <footer class="post-footer"><div class="post-eof"></div></footer>
+    </article>
+  ))}
+  {lastPage > 1 && (
+    <nav class="pagination" aria-label="文章分页">
+      {currentPage > 1 && <a class="extend prev" rel="prev" href={href(currentPage - 1)} aria-label="上一页"><i class="fa fa-angle-left"></i></a>}
+      {pages.map((page, index) => (
+        <Fragment>
+          {index > 0 && page - pages[index - 1] > 1 && <span class="space">&hellip;</span>}
+          {page === currentPage ? <span class="page-number current" aria-current="page">{page}</span> : <a class="page-number" href={href(page)}>{page}</a>}
+        </Fragment>
+      ))}
+      {currentPage < lastPage && <a class="extend next" rel="next" href={href(currentPage + 1)} aria-label="下一页"><i class="fa fa-angle-right"></i></a>}
+    </nav>
+  )}
+</div>

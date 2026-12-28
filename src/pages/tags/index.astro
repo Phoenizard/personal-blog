@@ -1,5 +1,24 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro'; import { getTerms } from '../../lib/content'; import { termHref } from '../../lib/site'; const terms=await getTerms('tags'); const max=Math.max(...terms.map((t)=>t.count));
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PagePanel from '../../components/PagePanel.astro';
+import { getTerms } from '../../lib/content';
+import { termHref } from '../../lib/site';
+
+const terms = (await getTerms('tags')).sort((a, b) => (a.name < b.name ? -1 : 1));
+// Hexo's tagcloud: 12–30px and #ccc–#111, by rank among the distinct counts.
+const ranks = [...new Set(terms.map((term) => term.count))].sort((a, b) => a - b);
+const style = (count: number) => {
+  const ratio = ranks.length > 1 ? ranks.indexOf(count) / (ranks.length - 1) : 0;
+  const grey = Math.round(204 + (17 - 204) * ratio);
+  return `font-size:${12 + 18 * ratio}px;color:rgb(${grey},${grey},${grey})`;
+};
 ---
-<BaseLayout title="标签"><section class="panel page-panel"><p class="eyebrow">Tags</p><h1 class="page-title">标签</h1><div class="cloud">{terms.map((term)=><a href={termHref('tags',term.name)} style={`--weight:${.82+term.count/max*.55}rem`}>#{term.name}<small>{term.count}</small></a>)}</div></section></BaseLayout>
-<style>.cloud{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:2rem}.cloud a{font-size:var(--weight);padding:.45rem .75rem;border-radius:999px;background:#f1eee7;color:#5d615f;text-decoration:none}.cloud a:hover{background:var(--accent-soft);color:var(--accent)}.cloud small{margin-left:.35rem;opacity:.62}</style>
+
+<BaseLayout title="标签">
+  <PagePanel title="标签">
+    <div class="tag-cloud">
+      <div class="tag-cloud-title">目前共计 {terms.length} 个标签</div>
+      <div class="tag-cloud-tags">{terms.map((term) => <Fragment><a href={termHref('tags', term.name)} style={style(term.count)}>{term.name}</a>{' '}</Fragment>)}</div>
+    </div>
+  </PagePanel>
+</BaseLayout>

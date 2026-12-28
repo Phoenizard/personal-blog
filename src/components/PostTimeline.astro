@@ -1,0 +1,29 @@
+---
+import type { Post } from '../lib/site';
+interface Props { posts: Post[]; title: string; kind?: string; }
+const { posts, title, kind } = Astro.props;
+const years = [...new Set(posts.map((post) => post.data.publishedAt.slice(0, 4)))];
+---
+<div class="content archive">
+  <div class="post-block">
+    <div class="posts-collapse">
+      <div class="collection-title"><h1 class="collection-header">{title}{kind && <small>{kind}</small>}</h1></div>
+      {years.map((year) => (
+        <Fragment>
+          <div class="collection-year"><span class="collection-header">{year}</span></div>
+          {posts.filter((post) => post.data.publishedAt.startsWith(year)).map((post) => (
+            <article>
+              <header class="post-header">
+                <div class="post-meta"><time datetime={`${post.data.publishedAt.replace(' ', 'T')}+08:00`}>{post.data.publishedAt.slice(5, 10)}</time></div>
+                <div class="post-title"><a class="post-title-link" href={post.data.legacyPath}>{post.data.title}</a></div>
+              </header>
+            </article>
+          ))}
+        </Fragment>
+      ))}
+    </div>
+  </div>
+</div>
+<style>
+  h1.collection-header { font-size: inherit; font-weight: 400; line-height: inherit; }
+</style>
